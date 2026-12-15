@@ -1,0 +1,5308 @@
+{
+  "lessons": [
+    {
+      "id": "greetings",
+      "order": 1,
+      "weekLabel": "Неделя 1",
+      "title": "Приветствие и вежливость",
+      "subtitle": "Как поздороваться, поблагодарить, познакомиться и попрощаться",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Вежливость в английском — это просто",
+        "body": "В английском нет разделения на «ты» и «вы» — одно слово you подходит для любого собеседника. А чтобы обращение или просьба звучали мягко и уважительно, достаточно добавить слово please в конце фразы.",
+        "keyPoints": [
+          "Одно слово you заменяет и «ты», и «вы» — ошибиться невозможно.",
+          "Слово please («пожалуйста» при просьбе) чаще всего ставят в конце фразы.",
+          "В ответ на «спасибо» говорят You are welcome, а не please."
+        ],
+        "pronunciationTip": {
+          "title": "Секрет звука «th» в слове Thank",
+          "text": "Сочетание th читается как мягкое «с» с кончиком языка у самых зубов. Не переживайте, если сначала получается обычное русское «с» — вас всё равно прекрасно поймут."
+        },
+        "example": {
+          "en": "Excuse me, please",
+          "ru": "Извините, пожалуйста",
+          "note": "Удобно говорить, когда вы хотите вежливо обратиться к прохожему или официанту."
+        }
+      },
+      "phrases": [
+        {
+          "id": "greetings-1",
+          "en": "Good morning",
+          "ru": "Доброе утро",
+          "transcriptionRu": "Гуд мо́нин",
+          "usageNote": "Обычно говорят до 12 часов дня.",
+          "wordBreakdown": [
+            {
+              "en": "Good",
+              "ru": "доброе"
+            },
+            {
+              "en": "morning",
+              "ru": "утро"
+            }
+          ],
+          "memoryTip": "«Гуд» (хорошо) знакомо многим, а «монин» звучит мягко, как утренний туман.",
+          "replyExample": {
+            "en": "Good morning! How are you?",
+            "ru": "Доброе утро! Как вы?"
+          }
+        },
+        {
+          "id": "greetings-2",
+          "en": "Thank you very much",
+          "ru": "Большое спасибо",
+          "transcriptionRu": "Сэнк ю ве́ри мач",
+          "usageNote": "Тёплая, искренняя благодарность.",
+          "wordBreakdown": [
+            {
+              "en": "Thank you",
+              "ru": "благодарю вас"
+            },
+            {
+              "en": "very much",
+              "ru": "очень сильно"
+            }
+          ],
+          "memoryTip": "Связка «ве́ри мач» усиливает благодарность, как наше «от всей души»."
+        },
+        {
+          "id": "greetings-3",
+          "en": "Excuse me",
+          "ru": "Извините (чтобы обратиться)",
+          "transcriptionRu": "Икскью́з ми",
+          "usageNote": "Когда нужно привлечь внимание или пройти мимо.",
+          "wordBreakdown": [
+            {
+              "en": "Excuse",
+              "ru": "извините"
+            },
+            {
+              "en": "me",
+              "ru": "меня"
+            }
+          ],
+          "memoryTip": "Говорите перед вопросом к незнакомому человеку — это сразу располагает к себе."
+        },
+        {
+          "id": "greetings-4",
+          "en": "You are welcome",
+          "ru": "Пожалуйста (в ответ на спасибо)",
+          "transcriptionRu": "Ю а ве́лкам",
+          "usageNote": "Так отвечают, когда вас поблагодарили.",
+          "wordBreakdown": [
+            {
+              "en": "You are",
+              "ru": "вы есть / вам"
+            },
+            {
+              "en": "welcome",
+              "ru": "всегда рады"
+            }
+          ],
+          "memoryTip": "«Вэлкам» часто пишут на ковриках у входа — здесь это значит «не за что»."
+        },
+        {
+          "id": "greetings-5",
+          "en": "Have a nice day",
+          "ru": "Хорошего дня",
+          "transcriptionRu": "Хэв э найс дэй",
+          "usageNote": "Приятная фраза при прощании в магазине или кафе.",
+          "wordBreakdown": [
+            {
+              "en": "Have",
+              "ru": "имейте"
+            },
+            {
+              "en": "a nice",
+              "ru": "приятного"
+            },
+            {
+              "en": "day",
+              "ru": "дня"
+            }
+          ],
+          "memoryTip": "Английские пожелания часто начинаются со слова Have («имейте»)."
+        },
+        {
+          "id": "greetings-6",
+          "en": "Good evening",
+          "ru": "Добрый вечер",
+          "transcriptionRu": "Гуд и́внин",
+          "usageNote": "Говорят примерно после 17–18 часов.",
+          "wordBreakdown": [
+            {
+              "en": "Good",
+              "ru": "добрый"
+            },
+            {
+              "en": "evening",
+              "ru": "вечер"
+            }
+          ],
+          "memoryTip": "Утро — morning («мо́нин»), вечер — evening («и́внин»): оба заканчиваются на мягкое «нин»."
+        },
+        {
+          "id": "greetings-7",
+          "en": "Nice to meet you",
+          "ru": "Приятно познакомиться",
+          "transcriptionRu": "Найс ту мит ю",
+          "usageNote": "Вежливая фраза при первом знакомстве.",
+          "wordBreakdown": [
+            {
+              "en": "Nice",
+              "ru": "приятно"
+            },
+            {
+              "en": "to meet",
+              "ru": "встретить"
+            },
+            {
+              "en": "you",
+              "ru": "вас"
+            }
+          ],
+          "memoryTip": "Слово nice («найс») значит «приятно, мило»."
+        },
+        {
+          "id": "greetings-8",
+          "en": "Goodbye, see you",
+          "ru": "До свидания, до встречи",
+          "transcriptionRu": "Гудба́й, си ю",
+          "usageNote": "Тёплое прощание с человеком, с которым ещё увидитесь.",
+          "wordBreakdown": [
+            {
+              "en": "Goodbye",
+              "ru": "до свидания"
+            },
+            {
+              "en": "see you",
+              "ru": "увидимся"
+            }
+          ],
+          "memoryTip": "«Си ю» буквально значит «увижу вас»."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "greetings-fill-1",
+          "situationRu": "Утром вы заходите в пекарню и здороваетесь с продавцом:",
+          "sentenceBefore": "Good ",
+          "sentenceAfter": "!",
+          "translationRu": "Доброе утро!",
+          "correctOption": "morning",
+          "options": [
+            "morning",
+            "welcome",
+            "much"
+          ],
+          "explanationRu": "Слово morning означает «утро», поэтому «Доброе утро» — Good morning."
+        },
+        {
+          "id": "greetings-fill-2",
+          "situationRu": "Вам помогли донести сумку, и вы от души благодарите:",
+          "sentenceBefore": "Thank you ",
+          "sentenceAfter": "!",
+          "translationRu": "Большое спасибо!",
+          "correctOption": "very much",
+          "options": [
+            "very much",
+            "please",
+            "evening"
+          ],
+          "explanationRu": "Чтобы усилить «спасибо» (Thank you), в конце добавляют very much."
+        },
+        {
+          "id": "greetings-fill-3",
+          "situationRu": "Вас представили новому соседу, и вы вежливо отвечаете:",
+          "sentenceBefore": "Nice to ",
+          "sentenceAfter": " you!",
+          "translationRu": "Приятно познакомиться!",
+          "correctOption": "meet",
+          "options": [
+            "meet",
+            "have",
+            "day"
+          ],
+          "explanationRu": "Meet означает «встретить / познакомиться»: Nice to meet you."
+        },
+        {
+          "id": "greetings-fill-4",
+          "situationRu": "Вы уходите вечером из гостей и тепло прощаетесь:",
+          "sentenceBefore": "Goodbye, ",
+          "sentenceAfter": "!",
+          "translationRu": "До свидания, до встречи!",
+          "correctOption": "see you",
+          "options": [
+            "see you",
+            "excuse me",
+            "morning"
+          ],
+          "explanationRu": "See you означает «увидимся / до встречи»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "greetings-tile-1",
+          "promptRu": "Большое спасибо",
+          "correctWords": [
+            "Thank",
+            "you",
+            "very",
+            "much"
+          ],
+          "extraWords": [
+            "please"
+          ],
+          "mistakeHint": "Сначала «Thank you», затем усиление «very much» в конце."
+        },
+        {
+          "id": "greetings-tile-2",
+          "promptRu": "Хорошего дня",
+          "correctWords": [
+            "Have",
+            "a",
+            "nice",
+            "day"
+          ],
+          "extraWords": [
+            "morning"
+          ],
+          "mistakeHint": "Фраза строится как «Имейте приятный день»: Have — a — nice — day."
+        },
+        {
+          "id": "greetings-tile-3",
+          "promptRu": "Пожалуйста (в ответ на спасибо)",
+          "correctWords": [
+            "You",
+            "are",
+            "welcome"
+          ],
+          "extraWords": [
+            "please"
+          ],
+          "mistakeHint": "В ответ на благодарность говорят «You are welcome»."
+        },
+        {
+          "id": "greetings-tile-4",
+          "promptRu": "Приятно познакомиться",
+          "correctWords": [
+            "Nice",
+            "to",
+            "meet",
+            "you"
+          ],
+          "extraWords": [
+            "good"
+          ],
+          "mistakeHint": "Порядок слов: Nice (приятно) — to meet (встретить) — you (вас)."
+        },
+        {
+          "id": "greetings-tile-5",
+          "promptRu": "Добрый вечер",
+          "correctWords": [
+            "Good",
+            "evening"
+          ],
+          "extraWords": [
+            "day"
+          ],
+          "mistakeHint": "Сначала «Good» (добрый), затем «evening» (вечер)."
+        }
+      ],
+      "dialogue": {
+        "title": "Утром в небольшой гостинице",
+        "partnerRole": "Администратор",
+        "settingRu": "Вы подходите к стойке регистрации утром. Сотрудник улыбается и здоровается.",
+        "turns": [
+          {
+            "id": "greetings-dlg-1",
+            "partnerEn": "Good morning! Here is your key.",
+            "partnerRu": "Доброе утро! Вот ваш ключ.",
+            "goalRu": "Поздоровайтесь и поблагодарите за ключ",
+            "correctReplyEn": "Good morning! Thank you very much.",
+            "options": [
+              {
+                "en": "Good morning! Thank you very much.",
+                "hintRu": "Доброе утро! Большое спасибо."
+              },
+              {
+                "en": "Excuse me, please.",
+                "hintRu": "Извините, пожалуйста."
+              },
+              {
+                "en": "You are welcome.",
+                "hintRu": "Пожалуйста (в ответ на спасибо)."
+              }
+            ],
+            "feedbackRu": "Прекрасно! Очень тёплый и естественный ответ."
+          },
+          {
+            "id": "greetings-dlg-2",
+            "partnerEn": "You are welcome! My name is Anna.",
+            "partnerRu": "Пожалуйста! Меня зовут Анна.",
+            "goalRu": "Скажите, что приятно познакомиться",
+            "correctReplyEn": "Nice to meet you!",
+            "options": [
+              {
+                "en": "Nice to meet you!",
+                "hintRu": "Приятно познакомиться!"
+              },
+              {
+                "en": "Good evening!",
+                "hintRu": "Добрый вечер!"
+              }
+            ],
+            "feedbackRu": "Отлично! Вежливо и дружелюбно."
+          },
+          {
+            "id": "greetings-dlg-3",
+            "partnerEn": "Have a nice day!",
+            "partnerRu": "Хорошего дня!",
+            "goalRu": "Пожелайте хорошего дня и попрощайтесь",
+            "correctReplyEn": "Thank you! Goodbye, see you.",
+            "options": [
+              {
+                "en": "Thank you! Goodbye, see you.",
+                "hintRu": "Спасибо! До свидания, до встречи."
+              },
+              {
+                "en": "Excuse me.",
+                "hintRu": "Извините."
+              }
+            ],
+            "feedbackRu": "Замечательно! Вы уверенно провели весь разговор."
+          }
+        ],
+        "closingEn": "See you later!",
+        "closingRu": "До встречи!"
+      }
+    },
+    {
+      "id": "cafe-shop",
+      "order": 2,
+      "weekLabel": "Неделя 1",
+      "title": "В кафе и магазине",
+      "subtitle": "Как сделать заказ, спросить цену, оплатить картой и попросить счёт",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Главные фразы для покупок и кафе",
+        "body": "Чтобы вежливо попросить кофе, воду или пакет, начните фразу с «Can I have...» (Можно мне...). А чтобы узнать цену любой вещи, достаточно спросить «How much is this?» (Сколько это стоит?).",
+        "keyPoints": [
+          "«Can I have ... , please?» — универсальный шаблон для любого заказа.",
+          "Для короткого заказа достаточно сказать «One coffee, please».",
+          "При оплате картой просто скажите «By card, please»."
+        ],
+        "pronunciationTip": {
+          "title": "Мягкий звук «w» в слове water",
+          "text": "В слове water («во́тэ») губы слегка складываются трубочкой, как для «у», а потом раскрываются. Но если сказать привычное «в» — в кафе вас всё равно поймут."
+        },
+        "example": {
+          "en": "Can I have tea, please?",
+          "ru": "Можно мне чай, пожалуйста?",
+          "note": "После «Can I have» просто назовите то, что хотите заказать."
+        }
+      },
+      "phrases": [
+        {
+          "id": "cafe-1",
+          "en": "Can I have water, please?",
+          "ru": "Можно мне воды, пожалуйста?",
+          "transcriptionRu": "Кэн ай хэв во́тэ, плиз?",
+          "usageNote": "Универсальная вежливая просьба в кафе или самолёте.",
+          "wordBreakdown": [
+            {
+              "en": "Can I have",
+              "ru": "можно мне"
+            },
+            {
+              "en": "water",
+              "ru": "воды"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "«Кэн ай хэв» — волшебный ключик для любого заказа."
+        },
+        {
+          "id": "cafe-2",
+          "en": "One coffee, please",
+          "ru": "Один кофе, пожалуйста",
+          "transcriptionRu": "Ван ко́фи, плиз",
+          "usageNote": "Короткий и понятный способ сделать заказ.",
+          "wordBreakdown": [
+            {
+              "en": "One",
+              "ru": "один"
+            },
+            {
+              "en": "coffee",
+              "ru": "кофе"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Coffee почти совпадает с русским «кофе», а one («ван») — это 1."
+        },
+        {
+          "id": "cafe-3",
+          "en": "How much is this?",
+          "ru": "Сколько это стоит?",
+          "transcriptionRu": "Ха́у мач из зис?",
+          "usageNote": "Удобно спрашивать, показывая на товар в магазине.",
+          "wordBreakdown": [
+            {
+              "en": "How much",
+              "ru": "сколько"
+            },
+            {
+              "en": "is",
+              "ru": "стоит"
+            },
+            {
+              "en": "this",
+              "ru": "это"
+            }
+          ],
+          "memoryTip": "«Ха́у мач» — главная связка для вопроса о цене."
+        },
+        {
+          "id": "cafe-4",
+          "en": "The bill, please",
+          "ru": "Счёт, пожалуйста",
+          "transcriptionRu": "Зэ бил, плиз",
+          "usageNote": "Когда вы готовы оплатить заказ в кафе.",
+          "wordBreakdown": [
+            {
+              "en": "The",
+              "ru": "(конкретный)"
+            },
+            {
+              "en": "bill",
+              "ru": "счёт"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "«Бил» легко запомнить по созвучию с «билет» (бумажка к оплате)."
+        },
+        {
+          "id": "cafe-5",
+          "en": "I would like tea",
+          "ru": "Я бы хотел(а) чай",
+          "transcriptionRu": "Ай вуд лайк ти",
+          "usageNote": "Очень вежливый вариант заказа для ресторана.",
+          "wordBreakdown": [
+            {
+              "en": "I would like",
+              "ru": "я бы хотел(а)"
+            },
+            {
+              "en": "tea",
+              "ru": "чай"
+            }
+          ],
+          "memoryTip": "«Ай вуд лайк» значит «мне бы хотелось»."
+        },
+        {
+          "id": "cafe-6",
+          "en": "By card, please",
+          "ru": "Картой, пожалуйста",
+          "transcriptionRu": "Бай кард, плиз",
+          "usageNote": "Говорят на кассе или официанту при оплате.",
+          "wordBreakdown": [
+            {
+              "en": "By card",
+              "ru": "картой"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Слово card («кард») звучит почти как русское «карта»."
+        },
+        {
+          "id": "cafe-7",
+          "en": "A small bag, please",
+          "ru": "Маленький пакет, пожалуйста",
+          "transcriptionRu": "Э смол бэг, плиз",
+          "usageNote": "Очень полезно на кассе в магазине.",
+          "wordBreakdown": [
+            {
+              "en": "A small",
+              "ru": "маленький"
+            },
+            {
+              "en": "bag",
+              "ru": "пакет / сумка"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Small («смол») — маленький, bag («бэг») — пакет или сумка."
+        },
+        {
+          "id": "cafe-8",
+          "en": "It is delicious",
+          "ru": "Это очень вкусно",
+          "transcriptionRu": "Ит из дили́шэс",
+          "usageNote": "Приятный комплимент в кафе или гостях.",
+          "wordBreakdown": [
+            {
+              "en": "It is",
+              "ru": "это есть"
+            },
+            {
+              "en": "delicious",
+              "ru": "очень вкусно"
+            }
+          ],
+          "memoryTip": "«Дили́шэс» созвучно со словом «деликатес» — вкусно!"
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "cafe-fill-1",
+          "situationRu": "Вы смотрите на сувенир в магазине и хотите узнать цену:",
+          "sentenceBefore": "How ",
+          "sentenceAfter": " is this?",
+          "translationRu": "Сколько это стоит?",
+          "correctOption": "much",
+          "options": [
+            "much",
+            "bill",
+            "card"
+          ],
+          "explanationRu": "Вопрос о цене всегда строится со связкой How much («сколько»)."
+        },
+        {
+          "id": "cafe-fill-2",
+          "situationRu": "Вы попили кофе и готовы расплатиться в кафе:",
+          "sentenceBefore": "The ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Счёт, пожалуйста.",
+          "correctOption": "bill",
+          "options": [
+            "bill",
+            "tea",
+            "bag"
+          ],
+          "explanationRu": "Слово bill означает «счёт» в кафе или ресторане."
+        },
+        {
+          "id": "cafe-fill-3",
+          "situationRu": "На кассе вас спрашивают, как вы будете платить:",
+          "sentenceBefore": "By ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Картой, пожалуйста.",
+          "correctOption": "card",
+          "options": [
+            "card",
+            "water",
+            "small"
+          ],
+          "explanationRu": "By card, please — «Картой, пожалуйста»."
+        },
+        {
+          "id": "cafe-fill-4",
+          "situationRu": "Вы пробуете пирог и хотите похвалить повара:",
+          "sentenceBefore": "It is ",
+          "sentenceAfter": "!",
+          "translationRu": "Это очень вкусно!",
+          "correctOption": "delicious",
+          "options": [
+            "delicious",
+            "bill",
+            "coffee"
+          ],
+          "explanationRu": "Delicious означает «очень вкусный / вкусно»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "cafe-tile-1",
+          "promptRu": "Сколько это стоит?",
+          "correctWords": [
+            "How",
+            "much",
+            "is",
+            "this?"
+          ],
+          "extraWords": [
+            "please"
+          ],
+          "mistakeHint": "Сначала «How much» (сколько), затем «is this?»."
+        },
+        {
+          "id": "cafe-tile-2",
+          "promptRu": "Можно мне воды, пожалуйста?",
+          "correctWords": [
+            "Can",
+            "I",
+            "have",
+            "water,",
+            "please?"
+          ],
+          "extraWords": [
+            "tea"
+          ],
+          "mistakeHint": "Сначала «Can I have», затем «water,» и в конце «please?»."
+        },
+        {
+          "id": "cafe-tile-3",
+          "promptRu": "Счёт, пожалуйста",
+          "correctWords": [
+            "The",
+            "bill,",
+            "please"
+          ],
+          "extraWords": [
+            "coffee"
+          ],
+          "mistakeHint": "Перед словом «bill» ставится «The», а «please» идёт в конце."
+        },
+        {
+          "id": "cafe-tile-4",
+          "promptRu": "Картой, пожалуйста",
+          "correctWords": [
+            "By",
+            "card,",
+            "please"
+          ],
+          "extraWords": [
+            "the"
+          ],
+          "mistakeHint": "«Картой» по-английски — By card, затем please."
+        },
+        {
+          "id": "cafe-tile-5",
+          "promptRu": "Маленький пакет, пожалуйста",
+          "correctWords": [
+            "A",
+            "small",
+            "bag,",
+            "please"
+          ],
+          "extraWords": [
+            "card"
+          ],
+          "mistakeHint": "Порядок слов: A — small (маленький) — bag, (пакет) — please."
+        }
+      ],
+      "dialogue": {
+        "title": "Утренний кофе в кафе",
+        "partnerRole": "Официант",
+        "settingRu": "Вы зашли в уютное кафе. Официант подходит к вашему столику.",
+        "turns": [
+          {
+            "id": "cafe-dlg-1",
+            "partnerEn": "Good morning! What would you like?",
+            "partnerRu": "Доброе утро! Что бы вы хотели?",
+            "goalRu": "Закажите один кофе",
+            "correctReplyEn": "One coffee, please.",
+            "options": [
+              {
+                "en": "One coffee, please.",
+                "hintRu": "Один кофе, пожалуйста."
+              },
+              {
+                "en": "The bill, please.",
+                "hintRu": "Счёт, пожалуйста."
+              },
+              {
+                "en": "By card, please.",
+                "hintRu": "Картой, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Отлично! Коротко, вежливо и сразу понятно."
+          },
+          {
+            "id": "cafe-dlg-2",
+            "partnerEn": "Here is your coffee. Anything else?",
+            "partnerRu": "Вот ваш кофе. Что-нибудь ещё?",
+            "goalRu": "Попросите ещё стакан воды",
+            "correctReplyEn": "Can I have water, please?",
+            "options": [
+              {
+                "en": "Can I have water, please?",
+                "hintRu": "Можно мне воды, пожалуйста?"
+              },
+              {
+                "en": "You are welcome.",
+                "hintRu": "Пожалуйста (в ответ на спасибо)."
+              }
+            ],
+            "feedbackRu": "Замечательно! Очень естественная просьба."
+          },
+          {
+            "id": "cafe-dlg-3",
+            "partnerEn": "Here is your bill. Cash or card?",
+            "partnerRu": "Вот ваш счёт. Наличными или картой?",
+            "goalRu": "Скажите, что оплатите картой",
+            "correctReplyEn": "By card, please.",
+            "options": [
+              {
+                "en": "By card, please.",
+                "hintRu": "Картой, пожалуйста."
+              },
+              {
+                "en": "A small bag, please.",
+                "hintRu": "Маленький пакет, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Браво! Вы полностью справились с визитом в кафе."
+          }
+        ],
+        "closingEn": "Thank you! Have a nice day!",
+        "closingRu": "Спасибо! Хорошего дня!"
+      }
+    },
+    {
+      "id": "city-help",
+      "order": 3,
+      "weekLabel": "Неделя 1",
+      "title": "В городе и когда нужна помощь",
+      "subtitle": "Как переспросить, попросить говорить медленнее и найти дорогу",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Как не растеряться в разговоре",
+        "body": "Даже если собеседник говорит слишком быстро, спокойно скажите «Slowly, please» (Помедленнее, пожалуйста). Люди всегда относятся с теплом, когда видят, что вы стараетесь общаться.",
+        "keyPoints": [
+          "«I don't understand» (Я не понимаю) — это нормальный и полезный инструмент.",
+          "Вопрос о месте всегда начинается со связки «Where is...» (Где находится...).",
+          "Фраза «Could you repeat, please?» вежливо просит повторить сказанное."
+        ],
+        "pronunciationTip": {
+          "title": "Как читать слово «Where» (Где)",
+          "text": "Буква «h» в слове Where не читается — произносится просто «вэ́а». Представьте мягкое «вэ» и лёгкий выдох «а» в конце."
+        },
+        "example": {
+          "en": "Slowly, please",
+          "ru": "Помедленнее, пожалуйста",
+          "note": "Эту короткую фразу можно сказать в любой момент, и собеседник замедлит речь."
+        }
+      },
+      "phrases": [
+        {
+          "id": "city-1",
+          "en": "I don't understand",
+          "ru": "Я не понимаю",
+          "transcriptionRu": "Ай донт андэстэ́нд",
+          "usageNote": "Спокойный способ сказать, что нужно объяснить проще.",
+          "wordBreakdown": [
+            {
+              "en": "I",
+              "ru": "я"
+            },
+            {
+              "en": "don't",
+              "ru": "не"
+            },
+            {
+              "en": "understand",
+              "ru": "понимаю"
+            }
+          ],
+          "memoryTip": "«Ай донт» всегда означает «я не...»."
+        },
+        {
+          "id": "city-2",
+          "en": "Slowly, please",
+          "ru": "Помедленнее, пожалуйста",
+          "transcriptionRu": "Сло́ули, плиз",
+          "usageNote": "Помогает, если собеседник говорит слишком быстро.",
+          "wordBreakdown": [
+            {
+              "en": "Slowly",
+              "ru": "медленно"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Произносите «сло́ули» растянуто — само звучание подсказывает смысл."
+        },
+        {
+          "id": "city-3",
+          "en": "Where is the exit?",
+          "ru": "Где выход?",
+          "transcriptionRu": "Вэ́а из зэ э́ксит?",
+          "usageNote": "Полезно в аэропорту, на вокзале или в торговом центре.",
+          "wordBreakdown": [
+            {
+              "en": "Where is",
+              "ru": "где находится"
+            },
+            {
+              "en": "the exit",
+              "ru": "выход"
+            }
+          ],
+          "memoryTip": "Слово EXIT светится на зелёных табличках над дверями — это «выход»."
+        },
+        {
+          "id": "city-4",
+          "en": "Can you help me?",
+          "ru": "Вы можете мне помочь?",
+          "transcriptionRu": "Кэн ю хэлп ми?",
+          "usageNote": "Вежливая просьба о помощи в любой ситуации.",
+          "wordBreakdown": [
+            {
+              "en": "Can you",
+              "ru": "можете ли вы"
+            },
+            {
+              "en": "help",
+              "ru": "помочь"
+            },
+            {
+              "en": "me",
+              "ru": "мне"
+            }
+          ],
+          "memoryTip": "«Хэлп» (помощь) знакомо многим, а «Кэн ю» значит «можете ли вы»."
+        },
+        {
+          "id": "city-5",
+          "en": "One moment, please",
+          "ru": "Одну минутку, пожалуйста",
+          "transcriptionRu": "Ван мо́умэнт, плиз",
+          "usageNote": "Когда нужно достать билет, очки или собраться с мыслями.",
+          "wordBreakdown": [
+            {
+              "en": "One",
+              "ru": "один"
+            },
+            {
+              "en": "moment",
+              "ru": "момент"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Слово moment почти совпадает с русским «момент»."
+        },
+        {
+          "id": "city-6",
+          "en": "Could you repeat, please?",
+          "ru": "Не могли бы вы повторить?",
+          "transcriptionRu": "Куд ю рипи́т, плиз?",
+          "usageNote": "Очень вежливая просьба повторить фразу ещё раз.",
+          "wordBreakdown": [
+            {
+              "en": "Could you",
+              "ru": "не могли бы вы"
+            },
+            {
+              "en": "repeat",
+              "ru": "повторить"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "«Рипи́т» — как русское слово «репетиция» (повторение)."
+        },
+        {
+          "id": "city-7",
+          "en": "I am lost",
+          "ru": "Я заблудился / заблудилась",
+          "transcriptionRu": "Ай эм лост",
+          "usageNote": "Короткая и честная фраза, после которой люди охотно помогают.",
+          "wordBreakdown": [
+            {
+              "en": "I am",
+              "ru": "я есть"
+            },
+            {
+              "en": "lost",
+              "ru": "потерявшийся"
+            }
+          ],
+          "memoryTip": "Всего три коротких слова: «Ай эм лост»."
+        },
+        {
+          "id": "city-8",
+          "en": "Where is the toilet?",
+          "ru": "Где туалет?",
+          "transcriptionRu": "Вэ́а из зэ то́йлет?",
+          "usageNote": "Незаменимая бытовая фраза в городе, кафе или на вокзале.",
+          "wordBreakdown": [
+            {
+              "en": "Where is",
+              "ru": "где находится"
+            },
+            {
+              "en": "the toilet",
+              "ru": "туалет"
+            }
+          ],
+          "memoryTip": "Toilet («то́йлет») звучит почти так же, как по-русски."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "city-fill-1",
+          "situationRu": "В аэропорту вы ищете выход к автобусам и спрашиваете сотрудника:",
+          "sentenceBefore": "Where is the ",
+          "sentenceAfter": "?",
+          "translationRu": "Где выход?",
+          "correctOption": "exit",
+          "options": [
+            "exit",
+            "moment",
+            "slowly"
+          ],
+          "explanationRu": "Слово exit означает «выход»."
+        },
+        {
+          "id": "city-fill-2",
+          "situationRu": "Вы ищете билет в сумке и просите немного подождать:",
+          "sentenceBefore": "One ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Одну минутку, пожалуйста.",
+          "correctOption": "moment",
+          "options": [
+            "moment",
+            "help",
+            "lost"
+          ],
+          "explanationRu": "One moment, please даёт вам спокойную паузу."
+        },
+        {
+          "id": "city-fill-3",
+          "situationRu": "Вы не расслышали ответ и вежливо просите повторить:",
+          "sentenceBefore": "Could you ",
+          "sentenceAfter": ", please?",
+          "translationRu": "Не могли бы вы повторить?",
+          "correctOption": "repeat",
+          "options": [
+            "repeat",
+            "exit",
+            "toilet"
+          ],
+          "explanationRu": "Repeat означает «повторить»."
+        },
+        {
+          "id": "city-fill-4",
+          "situationRu": "Вы свернули не туда и просите прохожего подсказать дорогу:",
+          "sentenceBefore": "Excuse me, I am ",
+          "sentenceAfter": ".",
+          "translationRu": "Извините, я заблудился(лась).",
+          "correctOption": "lost",
+          "options": [
+            "lost",
+            "moment",
+            "slowly"
+          ],
+          "explanationRu": "I am lost означает «Я заблудился / заблудилась»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "city-tile-1",
+          "promptRu": "Вы можете мне помочь?",
+          "correctWords": [
+            "Can",
+            "you",
+            "help",
+            "me?"
+          ],
+          "extraWords": [
+            "please"
+          ],
+          "mistakeHint": "Сначала «Can you», затем «help» и «me?»."
+        },
+        {
+          "id": "city-tile-2",
+          "promptRu": "Где выход?",
+          "correctWords": [
+            "Where",
+            "is",
+            "the",
+            "exit?"
+          ],
+          "extraWords": [
+            "this"
+          ],
+          "mistakeHint": "Сначала «Where is», затем «the exit?»."
+        },
+        {
+          "id": "city-tile-3",
+          "promptRu": "Одну минутку, пожалуйста",
+          "correctWords": [
+            "One",
+            "moment,",
+            "please"
+          ],
+          "extraWords": [
+            "slowly"
+          ],
+          "mistakeHint": "Буквально «Один момент, пожалуйста»: One — moment, — please."
+        },
+        {
+          "id": "city-tile-4",
+          "promptRu": "Где туалет?",
+          "correctWords": [
+            "Where",
+            "is",
+            "the",
+            "toilet?"
+          ],
+          "extraWords": [
+            "help"
+          ],
+          "mistakeHint": "Тот же шаблон: Where is — the toilet?"
+        },
+        {
+          "id": "city-tile-5",
+          "promptRu": "Я заблудился / заблудилась",
+          "correctWords": [
+            "I",
+            "am",
+            "lost"
+          ],
+          "extraWords": [
+            "not"
+          ],
+          "mistakeHint": "Три коротких слова: I — am — lost."
+        }
+      ],
+      "dialogue": {
+        "title": "На вокзале",
+        "partnerRole": "Сотрудник вокзала",
+        "settingRu": "Вы вышли из поезда и хотите найти выход в город. Вы подходите к сотруднику.",
+        "turns": [
+          {
+            "id": "city-dlg-1",
+            "partnerEn": "Hello! How can I help you?",
+            "partnerRu": "Здравствуйте! Чем я могу вам помочь?",
+            "goalRu": "Спросите, где находится выход",
+            "correctReplyEn": "Excuse me, where is the exit?",
+            "options": [
+              {
+                "en": "Excuse me, where is the exit?",
+                "hintRu": "Извините, где выход?"
+              },
+              {
+                "en": "One moment, please.",
+                "hintRu": "Одну минутку, пожалуйста."
+              },
+              {
+                "en": "By card, please.",
+                "hintRu": "Картой, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Отлично! Вежливое обращение и точный вопрос."
+          },
+          {
+            "id": "city-dlg-2",
+            "partnerEn": "Go straight past the ticket hall and turn left by the green sign.",
+            "partnerRu": "Идите прямо мимо кассового зала и поверните налево у зелёного указателя.",
+            "goalRu": "Попросите сказать помедленнее",
+            "correctReplyEn": "Slowly, please.",
+            "options": [
+              {
+                "en": "Slowly, please.",
+                "hintRu": "Помедленнее, пожалуйста."
+              },
+              {
+                "en": "You are welcome.",
+                "hintRu": "Пожалуйста (в ответ на спасибо)."
+              }
+            ],
+            "feedbackRu": "Браво! Просить говорить медленнее — всегда правильно."
+          },
+          {
+            "id": "city-dlg-3",
+            "partnerEn": "Straight ahead, then left. Do you need anything else?",
+            "partnerRu": "Прямо, затем налево. Вам нужно что-нибудь ещё?",
+            "goalRu": "Поблагодарите сотрудника",
+            "correctReplyEn": "Thank you very much!",
+            "options": [
+              {
+                "en": "Thank you very much!",
+                "hintRu": "Большое спасибо!"
+              },
+              {
+                "en": "I am lost.",
+                "hintRu": "Я заблудился."
+              }
+            ],
+            "feedbackRu": "Прекрасно! Вы уверенно сориентировались на вокзале."
+          }
+        ],
+        "closingEn": "You are welcome! Have a safe trip!",
+        "closingRu": "Пожалуйста! Счастливого пути!"
+      }
+    },
+    {
+      "id": "pharmacy-health",
+      "order": 4,
+      "weekLabel": "Неделя 1",
+      "title": "В аптеке и самочувствие",
+      "subtitle": "Как описать недомогание, попросить лекарство и понять инструкцию",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Короткие фразы о самочувствии",
+        "body": "Чтобы сказать, что у вас что-то болит или нужно лекарство, используйте простые начала «I have...» (У меня...) и «I need...» (Мне нужно...). Фармацевт или врач поймут вас сразу.",
+        "keyPoints": [
+          "«I need...» (Ай нид...) — универсальная фраза, когда что-то срочно нужно.",
+          "Слово pharmacy означает «аптека» (читается «фа́маси»).",
+          "«No allergy» — короткий и понятный ответ, если у вас нет аллергии."
+        ],
+        "pronunciationTip": {
+          "title": "Буквы «ph» в слове pharmacy",
+          "text": "Сочетание ph в английском почти всегда читается как русская буква «ф» (как в слове «фото»). Поэтому pharmacy звучит как «фа́маси»."
+        },
+        "example": {
+          "en": "I need medicine, please",
+          "ru": "Мне нужно лекарство, пожалуйста",
+          "note": "Фраза подходит и для аптеки, и для обращения к сотруднику отеля."
+        }
+      },
+      "phrases": [
+        {
+          "id": "pharmacy-1",
+          "en": "Where is the pharmacy?",
+          "ru": "Где находится аптека?",
+          "transcriptionRu": "Вэ́а из зэ фа́маси?",
+          "usageNote": "Удобно спросить на улице или на стойке отеля.",
+          "wordBreakdown": [
+            {
+              "en": "Where is",
+              "ru": "где находится"
+            },
+            {
+              "en": "the pharmacy",
+              "ru": "аптека"
+            }
+          ],
+          "memoryTip": "«Фа́маси» похоже на русское слово «фармацевт»."
+        },
+        {
+          "id": "pharmacy-2",
+          "en": "I have a headache",
+          "ru": "У меня болит голова",
+          "transcriptionRu": "Ай хэв э хэ́дэйк",
+          "usageNote": "Частая бытовая фраза в поездке или аптеке.",
+          "wordBreakdown": [
+            {
+              "en": "I have",
+              "ru": "у меня есть"
+            },
+            {
+              "en": "a headache",
+              "ru": "головная боль"
+            }
+          ],
+          "memoryTip": "Head («хэд» — голова) + ache («эйк» — боль)."
+        },
+        {
+          "id": "pharmacy-3",
+          "en": "I need medicine",
+          "ru": "Мне нужно лекарство",
+          "transcriptionRu": "Ай нид мэ́дисин",
+          "usageNote": "Понятная просьба в аптеке или клинике.",
+          "wordBreakdown": [
+            {
+              "en": "I need",
+              "ru": "мне нужно"
+            },
+            {
+              "en": "medicine",
+              "ru": "лекарство"
+            }
+          ],
+          "memoryTip": "«Мэ́дисин» легко запомнить по слову «медицина»."
+        },
+        {
+          "id": "pharmacy-4",
+          "en": "I feel better",
+          "ru": "Я чувствую себя лучше",
+          "transcriptionRu": "Ай фил бэ́тэ",
+          "usageNote": "Тёплая фраза, когда самочувствие улучшилось.",
+          "wordBreakdown": [
+            {
+              "en": "I feel",
+              "ru": "я чувствую себя"
+            },
+            {
+              "en": "better",
+              "ru": "лучше"
+            }
+          ],
+          "memoryTip": "«Фил» (чувствовать) + «бэ́тэ» (лучше)."
+        },
+        {
+          "id": "pharmacy-5",
+          "en": "Call a doctor, please",
+          "ru": "Позовите врача, пожалуйста",
+          "transcriptionRu": "Кол э до́ктэ, плиз",
+          "usageNote": "Важная фраза, если нужна медицинская помощь.",
+          "wordBreakdown": [
+            {
+              "en": "Call",
+              "ru": "позовите / вызовите"
+            },
+            {
+              "en": "a doctor",
+              "ru": "врача"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Слово «до́ктэ» (доктор) понятно без перевода."
+        },
+        {
+          "id": "pharmacy-6",
+          "en": "I have a fever",
+          "ru": "У меня температура",
+          "transcriptionRu": "Ай хэв э фи́вэ",
+          "usageNote": "Когда поднялась температура или знобит.",
+          "wordBreakdown": [
+            {
+              "en": "I have",
+              "ru": "у меня"
+            },
+            {
+              "en": "a fever",
+              "ru": "жар / температура"
+            }
+          ],
+          "memoryTip": "«Фи́вэ» — жар, высокая температура."
+        },
+        {
+          "id": "pharmacy-7",
+          "en": "No allergy",
+          "ru": "Аллергии нет",
+          "transcriptionRu": "Но́у э́лэджи",
+          "usageNote": "Фармацевты часто спрашивают про аллергию на лекарства.",
+          "wordBreakdown": [
+            {
+              "en": "No",
+              "ru": "нет"
+            },
+            {
+              "en": "allergy",
+              "ru": "аллергии"
+            }
+          ],
+          "memoryTip": "Allergy («э́лэджи») звучит почти как русское «аллергия»."
+        },
+        {
+          "id": "pharmacy-8",
+          "en": "Take after meals",
+          "ru": "Принимать после еды",
+          "transcriptionRu": "Тэйк а́фтэ милз",
+          "usageNote": "Частая надпись или совет фармацевта.",
+          "wordBreakdown": [
+            {
+              "en": "Take",
+              "ru": "принимайте"
+            },
+            {
+              "en": "after",
+              "ru": "после"
+            },
+            {
+              "en": "meals",
+              "ru": "еды"
+            }
+          ],
+          "memoryTip": "After («а́фтэ») значит «после», meals («милз») — приёмы пищи."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "pharmacy-fill-1",
+          "situationRu": "Вы ищете ближайшую аптеку и спрашиваете прохожего:",
+          "sentenceBefore": "Where is the ",
+          "sentenceAfter": "?",
+          "translationRu": "Где находится аптека?",
+          "correctOption": "pharmacy",
+          "options": [
+            "pharmacy",
+            "headache",
+            "better"
+          ],
+          "explanationRu": "Слово pharmacy означает «аптека»."
+        },
+        {
+          "id": "pharmacy-fill-2",
+          "situationRu": "Вы зашли в аптеку и просите лекарство:",
+          "sentenceBefore": "I need ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Мне нужно лекарство, пожалуйста.",
+          "correctOption": "medicine",
+          "options": [
+            "medicine",
+            "doctor",
+            "meals"
+          ],
+          "explanationRu": "Medicine означает «лекарство», а «I need» — «мне нужно»."
+        },
+        {
+          "id": "pharmacy-fill-3",
+          "situationRu": "У вас поднялась температура, и вы сообщаете об этом врачу:",
+          "sentenceBefore": "I have a ",
+          "sentenceAfter": ".",
+          "translationRu": "У меня температура.",
+          "correctOption": "fever",
+          "options": [
+            "fever",
+            "pharmacy",
+            "after"
+          ],
+          "explanationRu": "Fever означает «температура / жар»."
+        },
+        {
+          "id": "pharmacy-fill-4",
+          "situationRu": "Фармацевт спрашивает про аллергию, а у вас её нет:",
+          "sentenceBefore": "No ",
+          "sentenceAfter": ".",
+          "translationRu": "Аллергии нет.",
+          "correctOption": "allergy",
+          "options": [
+            "allergy",
+            "better",
+            "call"
+          ],
+          "explanationRu": "No allergy — короткий и понятный ответ «Аллергии нет»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "pharmacy-tile-1",
+          "promptRu": "Где находится аптека?",
+          "correctWords": [
+            "Where",
+            "is",
+            "the",
+            "pharmacy?"
+          ],
+          "extraWords": [
+            "please"
+          ],
+          "mistakeHint": "Сначала «Where is», затем «the pharmacy?»."
+        },
+        {
+          "id": "pharmacy-tile-2",
+          "promptRu": "Мне нужно лекарство",
+          "correctWords": [
+            "I",
+            "need",
+            "medicine"
+          ],
+          "extraWords": [
+            "doctor"
+          ],
+          "mistakeHint": "Сначала «I need» (мне нужно), затем «medicine»."
+        },
+        {
+          "id": "pharmacy-tile-3",
+          "promptRu": "Позовите врача, пожалуйста",
+          "correctWords": [
+            "Call",
+            "a",
+            "doctor,",
+            "please"
+          ],
+          "extraWords": [
+            "need"
+          ],
+          "mistakeHint": "Сначала «Call» (позовите), затем «a doctor,» и «please»."
+        },
+        {
+          "id": "pharmacy-tile-4",
+          "promptRu": "Я чувствую себя лучше",
+          "correctWords": [
+            "I",
+            "feel",
+            "better"
+          ],
+          "extraWords": [
+            "have"
+          ],
+          "mistakeHint": "Три слова по порядку: I — feel — better."
+        },
+        {
+          "id": "pharmacy-tile-5",
+          "promptRu": "Принимать после еды",
+          "correctWords": [
+            "Take",
+            "after",
+            "meals"
+          ],
+          "extraWords": [
+            "water"
+          ],
+          "mistakeHint": "Take (принимать) — after (после) — meals (еды)."
+        }
+      ],
+      "dialogue": {
+        "title": "В аптеке",
+        "partnerRole": "Фармацевт",
+        "settingRu": "Вы зашли в аптеку, потому что разболелась голова. Фармацевт приветливо встречает вас.",
+        "turns": [
+          {
+            "id": "pharmacy-dlg-1",
+            "partnerEn": "Hello! How can I help you today?",
+            "partnerRu": "Здравствуйте! Чем я могу вам помочь?",
+            "goalRu": "Скажите, что у вас болит голова",
+            "correctReplyEn": "I have a headache.",
+            "options": [
+              {
+                "en": "I have a headache.",
+                "hintRu": "У меня болит голова."
+              },
+              {
+                "en": "I feel better.",
+                "hintRu": "Я чувствую себя лучше."
+              },
+              {
+                "en": "The bill, please.",
+                "hintRu": "Счёт, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Отлично! Фармацевт сразу понял, чем помочь."
+          },
+          {
+            "id": "pharmacy-dlg-2",
+            "partnerEn": "Do you have any allergies?",
+            "partnerRu": "У вас есть какая-нибудь аллергия?",
+            "goalRu": "Ответьте, что аллергии нет",
+            "correctReplyEn": "No allergy.",
+            "options": [
+              {
+                "en": "No allergy.",
+                "hintRu": "Аллергии нет."
+              },
+              {
+                "en": "Call a doctor, please.",
+                "hintRu": "Позовите врача, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Верно! Коротко и понятно."
+          },
+          {
+            "id": "pharmacy-dlg-3",
+            "partnerEn": "Take after meals with water. Anything else?",
+            "partnerRu": "Принимайте после еды, запивая водой. Что-нибудь ещё?",
+            "goalRu": "Поблагодарите фармацевта",
+            "correctReplyEn": "Thank you very much!",
+            "options": [
+              {
+                "en": "Thank you very much!",
+                "hintRu": "Большое спасибо!"
+              },
+              {
+                "en": "I have a fever.",
+                "hintRu": "У меня температура."
+              }
+            ],
+            "feedbackRu": "Замечательно! Вы спокойно справились в аптеке."
+          }
+        ],
+        "closingEn": "You are welcome! Feel better soon.",
+        "closingRu": "Пожалуйста! Скорее поправляйтесь."
+      }
+    },
+    {
+      "id": "about-me",
+      "order": 5,
+      "weekLabel": "Неделя 1",
+      "title": "Знакомство и о себе",
+      "subtitle": "Как представиться, рассказать откуда вы и чем увлекаетесь",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Простые фразы о себе со словом «I» (Я)",
+        "body": "В английском предложения о себе почти всегда начинаются со слова I («ай» — я): «I am from...» (Я из...), «I live in...» (Я живу в...), «I like...» (Мне нравится...).",
+        "keyPoints": [
+          "«My name is...» — самый простой и вежливый способ представиться.",
+          "Слово «I» (я) всегда пишется с заглавной буквы.",
+          "Фраза «I am learning English» (Я учу английский) всегда вызывает уважение у собеседника."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «live» (жить)",
+          "text": "Слово live читается коротко — «лив» (не «лайв»). «Ай лив ин...» — «Я живу в...»."
+        },
+        "example": {
+          "en": "I am learning English",
+          "ru": "Я учу английский",
+          "note": "После этой фразы собеседники обычно говорят медленнее и доброжелательнее."
+        }
+      },
+      "phrases": [
+        {
+          "id": "about-1",
+          "en": "My name is Anna",
+          "ru": "Меня зовут Анна",
+          "transcriptionRu": "Май нэйм из А́нна",
+          "usageNote": "Подставьте своё имя вместо Anna.",
+          "wordBreakdown": [
+            {
+              "en": "My name",
+              "ru": "моё имя"
+            },
+            {
+              "en": "is",
+              "ru": "есть"
+            },
+            {
+              "en": "Anna",
+              "ru": "Анна"
+            }
+          ],
+          "memoryTip": "Name («нэйм») — имя, my («май») — моё."
+        },
+        {
+          "id": "about-2",
+          "en": "I am from Ukraine",
+          "ru": "Я из Украины",
+          "transcriptionRu": "Ай эм фром Юкрэ́йн",
+          "usageNote": "После «I am from» можно назвать любую страну или город.",
+          "wordBreakdown": [
+            {
+              "en": "I am",
+              "ru": "я есть"
+            },
+            {
+              "en": "from",
+              "ru": "из"
+            },
+            {
+              "en": "Ukraine",
+              "ru": "Украины"
+            }
+          ],
+          "memoryTip": "From («фром») — «из / откуда»."
+        },
+        {
+          "id": "about-3",
+          "en": "I live in Kyiv",
+          "ru": "Я живу в Киеве",
+          "transcriptionRu": "Ай лив ин Ки́ив",
+          "usageNote": "После «I live in» назовите ваш город.",
+          "wordBreakdown": [
+            {
+              "en": "I live",
+              "ru": "я живу"
+            },
+            {
+              "en": "in",
+              "ru": "в"
+            },
+            {
+              "en": "Kyiv",
+              "ru": "Киеве"
+            }
+          ],
+          "memoryTip": "In («ин») — короткий предлог «в»."
+        },
+        {
+          "id": "about-4",
+          "en": "I am learning English",
+          "ru": "Я учу английский",
+          "transcriptionRu": "Ай эм лё́нин И́нглиш",
+          "usageNote": "Отличная фраза для знакомства с иностранцами.",
+          "wordBreakdown": [
+            {
+              "en": "I am learning",
+              "ru": "я сейчас учу"
+            },
+            {
+              "en": "English",
+              "ru": "английский"
+            }
+          ],
+          "memoryTip": "Learning («лё́нин») — учусь, изучаю."
+        },
+        {
+          "id": "about-5",
+          "en": "I speak a little English",
+          "ru": "Я немного говорю по-английски",
+          "transcriptionRu": "Ай спик э литл И́нглиш",
+          "usageNote": "Снимает напряжение в начале беседы.",
+          "wordBreakdown": [
+            {
+              "en": "I speak",
+              "ru": "я говорю"
+            },
+            {
+              "en": "a little",
+              "ru": "немного"
+            },
+            {
+              "en": "English",
+              "ru": "по-английски"
+            }
+          ],
+          "memoryTip": "Speak («спик») — говорить (как слово «спикер»)."
+        },
+        {
+          "id": "about-6",
+          "en": "This is my family",
+          "ru": "Это моя семья",
+          "transcriptionRu": "Зис из май фэ́мили",
+          "usageNote": "Когда показываете фото или представляете близких.",
+          "wordBreakdown": [
+            {
+              "en": "This is",
+              "ru": "это есть"
+            },
+            {
+              "en": "my family",
+              "ru": "моя семья"
+            }
+          ],
+          "memoryTip": "Family («фэ́мили») похоже на русское «фамилия / семья»."
+        },
+        {
+          "id": "about-7",
+          "en": "I like reading",
+          "ru": "Мне нравится читать",
+          "transcriptionRu": "Ай лайк ри́дин",
+          "usageNote": "Расскажите о своём любимом занятии.",
+          "wordBreakdown": [
+            {
+              "en": "I like",
+              "ru": "мне нравится"
+            },
+            {
+              "en": "reading",
+              "ru": "чтение"
+            }
+          ],
+          "memoryTip": "Like («лайк») — нравится, reading («ри́дин») — чтение."
+        },
+        {
+          "id": "about-8",
+          "en": "How are you today?",
+          "ru": "Как ваши дела сегодня?",
+          "transcriptionRu": "Ха́у а ю тудэ́й?",
+          "usageNote": "Дружелюбный вопрос при встрече.",
+          "wordBreakdown": [
+            {
+              "en": "How are you",
+              "ru": "как вы"
+            },
+            {
+              "en": "today",
+              "ru": "сегодня"
+            }
+          ],
+          "memoryTip": "Today («тудэ́й») — «сегодня» (содержит слово day — день)."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "about-fill-1",
+          "situationRu": "Вы знакомитесь с новым человеком и называете своё имя:",
+          "sentenceBefore": "My ",
+          "sentenceAfter": " is Anna.",
+          "translationRu": "Меня зовут Анна.",
+          "correctOption": "name",
+          "options": [
+            "name",
+            "family",
+            "today"
+          ],
+          "explanationRu": "Name означает «имя»: My name is..."
+        },
+        {
+          "id": "about-fill-2",
+          "situationRu": "Вы говорите, что немного говорите по-английски:",
+          "sentenceBefore": "I ",
+          "sentenceAfter": " a little English.",
+          "translationRu": "Я немного говорю по-английски.",
+          "correctOption": "speak",
+          "options": [
+            "speak",
+            "live",
+            "like"
+          ],
+          "explanationRu": "Speak означает «говорить на языке»."
+        },
+        {
+          "id": "about-fill-3",
+          "situationRu": "Вы показываете фотографию своей семьи:",
+          "sentenceBefore": "This is my ",
+          "sentenceAfter": ".",
+          "translationRu": "Это моя семья.",
+          "correctOption": "family",
+          "options": [
+            "family",
+            "reading",
+            "English"
+          ],
+          "explanationRu": "Family означает «семья»."
+        },
+        {
+          "id": "about-fill-4",
+          "situationRu": "Вы рассказываете, что любите читать книги:",
+          "sentenceBefore": "I like ",
+          "sentenceAfter": ".",
+          "translationRu": "Мне нравится читать.",
+          "correctOption": "reading",
+          "options": [
+            "reading",
+            "from",
+            "today"
+          ],
+          "explanationRu": "Reading означает «чтение / читать»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "about-tile-1",
+          "promptRu": "Я учу английский",
+          "correctWords": [
+            "I",
+            "am",
+            "learning",
+            "English"
+          ],
+          "extraWords": [
+            "from"
+          ],
+          "mistakeHint": "Порядок слов: I — am — learning — English."
+        },
+        {
+          "id": "about-tile-2",
+          "promptRu": "Это моя семья",
+          "correctWords": [
+            "This",
+            "is",
+            "my",
+            "family"
+          ],
+          "extraWords": [
+            "name"
+          ],
+          "mistakeHint": "Сначала «This is» (это), затем «my family» (моя семья)."
+        },
+        {
+          "id": "about-tile-3",
+          "promptRu": "Мне нравится читать",
+          "correctWords": [
+            "I",
+            "like",
+            "reading"
+          ],
+          "extraWords": [
+            "speak"
+          ],
+          "mistakeHint": "I — like (нравится) — reading (читать)."
+        },
+        {
+          "id": "about-tile-4",
+          "promptRu": "Как ваши дела сегодня?",
+          "correctWords": [
+            "How",
+            "are",
+            "you",
+            "today?"
+          ],
+          "extraWords": [
+            "much"
+          ],
+          "mistakeHint": "Сначала «How are you» (как вы), в конце «today?» (сегодня)."
+        },
+        {
+          "id": "about-tile-5",
+          "promptRu": "Я немного говорю по-английски",
+          "correctWords": [
+            "I",
+            "speak",
+            "a",
+            "little",
+            "English"
+          ],
+          "extraWords": [
+            "live"
+          ],
+          "mistakeHint": "I speak (я говорю) — a little (немного) — English."
+        }
+      ],
+      "dialogue": {
+        "title": "Знакомство с соседкой",
+        "partnerRole": "Соседка Мария",
+        "settingRu": "Вы встретились в парке на скамейке и разговорились с приветливой женщиной.",
+        "turns": [
+          {
+            "id": "about-dlg-1",
+            "partnerEn": "Hello! How are you today?",
+            "partnerRu": "Здравствуйте! Как ваши дела сегодня?",
+            "goalRu": "Ответьте, что всё хорошо, и скажите, что учите английский",
+            "correctReplyEn": "I am fine, thank you! I am learning English.",
+            "options": [
+              {
+                "en": "I am fine, thank you! I am learning English.",
+                "hintRu": "Хорошо, спасибо! Я учу английский."
+              },
+              {
+                "en": "Where is the exit?",
+                "hintRu": "Где выход?"
+              },
+              {
+                "en": "The bill, please.",
+                "hintRu": "Счёт, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Замечательно! Сразу тёплый контакт."
+          },
+          {
+            "id": "about-dlg-2",
+            "partnerEn": "That is wonderful! What do you like to do?",
+            "partnerRu": "Как замечательно! Чем вы любите заниматься?",
+            "goalRu": "Скажите, что любите читать",
+            "correctReplyEn": "I like reading.",
+            "options": [
+              {
+                "en": "I like reading.",
+                "hintRu": "Мне нравится читать."
+              },
+              {
+                "en": "I have a headache.",
+                "hintRu": "У меня болит голова."
+              }
+            ],
+            "feedbackRu": "Отлично! Просто и понятно."
+          },
+          {
+            "id": "about-dlg-3",
+            "partnerEn": "Me too! Nice to meet you.",
+            "partnerRu": "Я тоже! Приятно познакомиться.",
+            "goalRu": "Ответьте взаимностью",
+            "correctReplyEn": "Nice to meet you!",
+            "options": [
+              {
+                "en": "Nice to meet you!",
+                "hintRu": "Приятно познакомиться!"
+              },
+              {
+                "en": "Slowly, please.",
+                "hintRu": "Помедленнее, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Прекрасно! Очень душевная беседа."
+          }
+        ],
+        "closingEn": "Have a lovely day!",
+        "closingRu": "Прекрасного вам дня!"
+      }
+    },
+    {
+      "id": "numbers-time",
+      "order": 6,
+      "weekLabel": "Неделя 1",
+      "title": "Числа, время и расписание",
+      "subtitle": "Как спросить который час, договориться о встрече и купить билеты",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Как говорить о времени просто",
+        "body": "Чтобы спросить время, говорят «What time is it?» (Который час?). А чтобы назвать точное время встречи, ставят маленькое слово at перед часом: «at nine o'clock» (в девять часов).",
+        "keyPoints": [
+          "Перед точным временем ставится слово at («в»): at nine o'clock.",
+          "Утром — in the morning, вечером — in the evening.",
+          "Half past ten буквально значит «половина после десяти» (10:30)."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «hour» и «o'clock»",
+          "text": "Слово o'clock («окло́к») означает «ровно столько-то часов». «Эт найн окло́к» — «в девять часов»."
+        },
+        "example": {
+          "en": "At nine o'clock",
+          "ru": "В девять часов",
+          "note": "Просто подставьте нужное число вместо nine."
+        }
+      },
+      "phrases": [
+        {
+          "id": "time-1",
+          "en": "What time is it?",
+          "ru": "Который час?",
+          "transcriptionRu": "Вот тайм из ит?",
+          "usageNote": "Самый частый вопрос о времени.",
+          "wordBreakdown": [
+            {
+              "en": "What time",
+              "ru": "какое время"
+            },
+            {
+              "en": "is it",
+              "ru": "есть сейчас"
+            }
+          ],
+          "memoryTip": "Time («тайм») — время (как «таймер»)."
+        },
+        {
+          "id": "time-2",
+          "en": "At nine o'clock",
+          "ru": "В девять часов",
+          "transcriptionRu": "Эт найн окло́к",
+          "usageNote": "Удобно для времени завтрака, экскурсии или приёма.",
+          "wordBreakdown": [
+            {
+              "en": "At",
+              "ru": "в"
+            },
+            {
+              "en": "nine",
+              "ru": "девять"
+            },
+            {
+              "en": "o'clock",
+              "ru": "часов"
+            }
+          ],
+          "memoryTip": "At — всегда «в» перед временем на часах."
+        },
+        {
+          "id": "time-3",
+          "en": "In the morning",
+          "ru": "Утром",
+          "transcriptionRu": "Ин зэ мо́нин",
+          "usageNote": "Когда договариваетесь на утреннее время.",
+          "wordBreakdown": [
+            {
+              "en": "In the",
+              "ru": "в"
+            },
+            {
+              "en": "morning",
+              "ru": "утро"
+            }
+          ],
+          "memoryTip": "Слово morning вы уже знаете из 1-го урока!"
+        },
+        {
+          "id": "time-4",
+          "en": "In the evening",
+          "ru": "Вечером",
+          "transcriptionRu": "Ин зэ и́внин",
+          "usageNote": "Для вечерних планов и звонков.",
+          "wordBreakdown": [
+            {
+              "en": "In the",
+              "ru": "в"
+            },
+            {
+              "en": "evening",
+              "ru": "вечер"
+            }
+          ],
+          "memoryTip": "Evening («и́внин») — вечер."
+        },
+        {
+          "id": "time-5",
+          "en": "Today and tomorrow",
+          "ru": "Сегодня и завтра",
+          "transcriptionRu": "Тудэ́й энд тумо́роу",
+          "usageNote": "Два главных слова для планирования.",
+          "wordBreakdown": [
+            {
+              "en": "Today",
+              "ru": "сегодня"
+            },
+            {
+              "en": "and",
+              "ru": "и"
+            },
+            {
+              "en": "tomorrow",
+              "ru": "завтра"
+            }
+          ],
+          "memoryTip": "Оба слова начинаются на «ту-»: тудэ́й (сегодня) и тумо́роу (завтра)."
+        },
+        {
+          "id": "time-6",
+          "en": "Two tickets, please",
+          "ru": "Два билета, пожалуйста",
+          "transcriptionRu": "Ту ти́кетс, плиз",
+          "usageNote": "В музее, театре, автобусе или на вокзале.",
+          "wordBreakdown": [
+            {
+              "en": "Two",
+              "ru": "два"
+            },
+            {
+              "en": "tickets",
+              "ru": "билета"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Two («ту») — два, tickets («ти́кетс») — билеты."
+        },
+        {
+          "id": "time-7",
+          "en": "Half past ten",
+          "ru": "Половина одиннадцатого (10:30)",
+          "transcriptionRu": "Хаф паст тэн",
+          "usageNote": "Буквально «половина после десяти».",
+          "wordBreakdown": [
+            {
+              "en": "Half",
+              "ru": "половина"
+            },
+            {
+              "en": "past",
+              "ru": "после"
+            },
+            {
+              "en": "ten",
+              "ru": "десяти"
+            }
+          ],
+          "memoryTip": "В английском называют час, который УЖЕ прошёл: «половина после 10» = 10:30."
+        },
+        {
+          "id": "time-8",
+          "en": "Wait a minute",
+          "ru": "Подождите минутку",
+          "transcriptionRu": "Вэйт э ми́нит",
+          "usageNote": "Спокойная просьба не спешить.",
+          "wordBreakdown": [
+            {
+              "en": "Wait",
+              "ru": "подождите"
+            },
+            {
+              "en": "a minute",
+              "ru": "минутку"
+            }
+          ],
+          "memoryTip": "Minute («ми́нит») звучит почти как «минута»."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "time-fill-1",
+          "situationRu": "Вы хотите узнать у прохожего, который сейчас час:",
+          "sentenceBefore": "What ",
+          "sentenceAfter": " is it?",
+          "translationRu": "Который час?",
+          "correctOption": "time",
+          "options": [
+            "time",
+            "morning",
+            "tickets"
+          ],
+          "explanationRu": "What time is it? — «Который час?»."
+        },
+        {
+          "id": "time-fill-2",
+          "situationRu": "Вы покупаете два билета в музей:",
+          "sentenceBefore": "Two ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Два билета, пожалуйста.",
+          "correctOption": "tickets",
+          "options": [
+            "tickets",
+            "minutes",
+            "evening"
+          ],
+          "explanationRu": "Tickets означает «билеты»."
+        },
+        {
+          "id": "time-fill-3",
+          "situationRu": "Вы договариваетесь созвониться завтра:",
+          "sentenceBefore": "Today and ",
+          "sentenceAfter": ".",
+          "translationRu": "Сегодня и завтра.",
+          "correctOption": "tomorrow",
+          "options": [
+            "tomorrow",
+            "half",
+            "nine"
+          ],
+          "explanationRu": "Tomorrow означает «завтра»."
+        },
+        {
+          "id": "time-fill-4",
+          "situationRu": "Вы просите немного подождать:",
+          "sentenceBefore": "Wait a ",
+          "sentenceAfter": ".",
+          "translationRu": "Подождите минутку.",
+          "correctOption": "minute",
+          "options": [
+            "minute",
+            "time",
+            "ticket"
+          ],
+          "explanationRu": "Wait a minute — «Подождите минутку»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "time-tile-1",
+          "promptRu": "Который час?",
+          "correctWords": [
+            "What",
+            "time",
+            "is",
+            "it?"
+          ],
+          "extraWords": [
+            "much"
+          ],
+          "mistakeHint": "What time (какое время) — is it? (сейчас)."
+        },
+        {
+          "id": "time-tile-2",
+          "promptRu": "Два билета, пожалуйста",
+          "correctWords": [
+            "Two",
+            "tickets,",
+            "please"
+          ],
+          "extraWords": [
+            "one"
+          ],
+          "mistakeHint": "Two (два) — tickets, (билета) — please."
+        },
+        {
+          "id": "time-tile-3",
+          "promptRu": "В девять часов",
+          "correctWords": [
+            "At",
+            "nine",
+            "o'clock"
+          ],
+          "extraWords": [
+            "in"
+          ],
+          "mistakeHint": "Перед временем на часах ставится At: At — nine — o'clock."
+        },
+        {
+          "id": "time-tile-4",
+          "promptRu": "Подождите минутку",
+          "correctWords": [
+            "Wait",
+            "a",
+            "minute"
+          ],
+          "extraWords": [
+            "time"
+          ],
+          "mistakeHint": "Wait (подождите) — a minute (минутку)."
+        },
+        {
+          "id": "time-tile-5",
+          "promptRu": "Сегодня и завтра",
+          "correctWords": [
+            "Today",
+            "and",
+            "tomorrow"
+          ],
+          "extraWords": [
+            "morning"
+          ],
+          "mistakeHint": "Today (сегодня) — and (и) — tomorrow (завтра)."
+        }
+      ],
+      "dialogue": {
+        "title": "В кассе музея",
+        "partnerRole": "Кассир",
+        "settingRu": "Вы пришли в художественный музей и хотите купить билеты на экскурсию.",
+        "turns": [
+          {
+            "id": "time-dlg-1",
+            "partnerEn": "Good morning! How many tickets?",
+            "partnerRu": "Доброе утро! Сколько билетов?",
+            "goalRu": "Попросите два билета",
+            "correctReplyEn": "Two tickets, please.",
+            "options": [
+              {
+                "en": "Two tickets, please.",
+                "hintRu": "Два билета, пожалуйста."
+              },
+              {
+                "en": "What time is it?",
+                "hintRu": "Который час?"
+              },
+              {
+                "en": "In the evening.",
+                "hintRu": "Вечером."
+              }
+            ],
+            "feedbackRu": "Отлично! Быстро и понятно."
+          },
+          {
+            "id": "time-dlg-2",
+            "partnerEn": "The tour starts at half past ten.",
+            "partnerRu": "Экскурсия начинается в 10:30.",
+            "goalRu": "Спросите, который сейчас час",
+            "correctReplyEn": "What time is it?",
+            "options": [
+              {
+                "en": "What time is it?",
+                "hintRu": "Который час?"
+              },
+              {
+                "en": "Today and tomorrow.",
+                "hintRu": "Сегодня и завтра."
+              }
+            ],
+            "feedbackRu": "Верно! Очень полезный вопрос."
+          },
+          {
+            "id": "time-dlg-3",
+            "partnerEn": "It is ten o'clock. You have thirty minutes.",
+            "partnerRu": "Сейчас десять часов. У вас есть тридцать минут.",
+            "goalRu": "Поблагодарите кассира",
+            "correctReplyEn": "Thank you very much!",
+            "options": [
+              {
+                "en": "Thank you very much!",
+                "hintRu": "Большое спасибо!"
+              },
+              {
+                "en": "Wait a minute.",
+                "hintRu": "Подождите минутку."
+              }
+            ],
+            "feedbackRu": "Замечательно! Отличное начало экскурсии."
+          }
+        ],
+        "closingEn": "Enjoy the museum!",
+        "closingRu": "Приятного посещения музея!"
+      }
+    },
+    {
+      "id": "days-weather",
+      "order": 7,
+      "weekLabel": "Неделя 1",
+      "title": "Погода и настроение",
+      "subtitle": "Как поддержать лёгкий разговор о погоде и рассказать о настроении",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Погода всегда начинается с «It is...»",
+        "body": "По-русски мы говорим просто «Тепло» или «Солнечно». В английском перед описанием погоды всегда ставят короткую связку «It is» («Ит из»): «It is warm» (Тепло), «It is sunny» (Солнечно).",
+        "keyPoints": [
+          "«It is...» — обязательное начало для фраз о погоде.",
+          "Разговор о погоде — лучший способ дружелюбно начать беседу в любой стране.",
+          "«Let's...» (Давайте...) — мягкое приглашение: «Let's take a walk» (Давайте прогуляемся)."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «warm» (тёплый)",
+          "text": "В слове warm буква «a» читается как долгое «о» — «вом». «Ит из вом» — «Тепло»."
+        },
+        "example": {
+          "en": "It is sunny today",
+          "ru": "Сегодня солнечно",
+          "note": "Короткая и приятная фраза для начала разговора."
+        }
+      },
+      "phrases": [
+        {
+          "id": "weather-1",
+          "en": "It is sunny today",
+          "ru": "Сегодня солнечно",
+          "transcriptionRu": "Ит из са́ни тудэ́й",
+          "usageNote": "Когда на улице ясная, солнечная погода.",
+          "wordBreakdown": [
+            {
+              "en": "It is",
+              "ru": "(есть)"
+            },
+            {
+              "en": "sunny",
+              "ru": "солнечно"
+            },
+            {
+              "en": "today",
+              "ru": "сегодня"
+            }
+          ],
+          "memoryTip": "Sun («сан») — солнце, sunny («са́ни») — солнечно."
+        },
+        {
+          "id": "weather-2",
+          "en": "It is raining",
+          "ru": "Идёт дождь",
+          "transcriptionRu": "Ит из рэ́йнин",
+          "usageNote": "Когда на улице дождь.",
+          "wordBreakdown": [
+            {
+              "en": "It is",
+              "ru": "(идёт)"
+            },
+            {
+              "en": "raining",
+              "ru": "дождь"
+            }
+          ],
+          "memoryTip": "Rain («рэйн») — дождь."
+        },
+        {
+          "id": "weather-3",
+          "en": "It is warm outside",
+          "ru": "На улице тепло",
+          "transcriptionRu": "Ит из вом аутса́йд",
+          "usageNote": "Приятная тёплая погода.",
+          "wordBreakdown": [
+            {
+              "en": "It is warm",
+              "ru": "тепло"
+            },
+            {
+              "en": "outside",
+              "ru": "снаружи / на улице"
+            }
+          ],
+          "memoryTip": "Outside («аутса́йд») — снаружи, на улице."
+        },
+        {
+          "id": "weather-4",
+          "en": "It is cold today",
+          "ru": "Сегодня холодно",
+          "transcriptionRu": "Ит из ко́улд тудэ́й",
+          "usageNote": "Когда на улице прохладно или морозно.",
+          "wordBreakdown": [
+            {
+              "en": "It is cold",
+              "ru": "холодно"
+            },
+            {
+              "en": "today",
+              "ru": "сегодня"
+            }
+          ],
+          "memoryTip": "Cold («ко́улд») — холодно."
+        },
+        {
+          "id": "weather-5",
+          "en": "What a lovely day",
+          "ru": "Какой прекрасный день",
+          "transcriptionRu": "Вот э ла́вли дэй",
+          "usageNote": "Очень английская тёплая фраза при хорошей погоде.",
+          "wordBreakdown": [
+            {
+              "en": "What a",
+              "ru": "какой"
+            },
+            {
+              "en": "lovely",
+              "ru": "прекрасный"
+            },
+            {
+              "en": "day",
+              "ru": "день"
+            }
+          ],
+          "memoryTip": "Lovely («ла́вли») происходит от слова love («любовь»)."
+        },
+        {
+          "id": "weather-6",
+          "en": "I feel great",
+          "ru": "Я чувствую себя прекрасно",
+          "transcriptionRu": "Ай фил грэйт",
+          "usageNote": "Когда настроение и самочувствие отличные.",
+          "wordBreakdown": [
+            {
+              "en": "I feel",
+              "ru": "я чувствую себя"
+            },
+            {
+              "en": "great",
+              "ru": "прекрасно"
+            }
+          ],
+          "memoryTip": "Great («грэйт») — великолепно, отлично."
+        },
+        {
+          "id": "weather-7",
+          "en": "I am a bit tired",
+          "ru": "Я немного устал(а)",
+          "transcriptionRu": "Ай эм э бит та́йэд",
+          "usageNote": "Спокойно сказать, что пора отдохнуть.",
+          "wordBreakdown": [
+            {
+              "en": "I am",
+              "ru": "я"
+            },
+            {
+              "en": "a bit",
+              "ru": "немного"
+            },
+            {
+              "en": "tired",
+              "ru": "устал(а)"
+            }
+          ],
+          "memoryTip": "A bit («э бит») — чуть-чуть, немного."
+        },
+        {
+          "id": "weather-8",
+          "en": "Let's take a walk",
+          "ru": "Давайте прогуляемся",
+          "transcriptionRu": "Лэтс тэйк э вок",
+          "usageNote": "Приятное предложение пойти на прогулку.",
+          "wordBreakdown": [
+            {
+              "en": "Let's",
+              "ru": "давайте"
+            },
+            {
+              "en": "take a walk",
+              "ru": "прогуляемся"
+            }
+          ],
+          "memoryTip": "Walk («вок») — прогулка пешком."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "weather-fill-1",
+          "situationRu": "Вы выглядываете в окно, а там светит яркое солнце:",
+          "sentenceBefore": "It is ",
+          "sentenceAfter": " today!",
+          "translationRu": "Сегодня солнечно!",
+          "correctOption": "sunny",
+          "options": [
+            "sunny",
+            "tired",
+            "walk"
+          ],
+          "explanationRu": "Sunny означает «солнечно»."
+        },
+        {
+          "id": "weather-fill-2",
+          "situationRu": "Вы выходите во двор и чувствуете приятное тепло:",
+          "sentenceBefore": "It is ",
+          "sentenceAfter": " outside.",
+          "translationRu": "На улице тепло.",
+          "correctOption": "warm",
+          "options": [
+            "warm",
+            "raining",
+            "great"
+          ],
+          "explanationRu": "Warm означает «тепло»."
+        },
+        {
+          "id": "weather-fill-3",
+          "situationRu": "После долгой прогулки вы хотите немного отдохнуть:",
+          "sentenceBefore": "I am a bit ",
+          "sentenceAfter": ".",
+          "translationRu": "Я немного устал(а).",
+          "correctOption": "tired",
+          "options": [
+            "tired",
+            "sunny",
+            "cold"
+          ],
+          "explanationRu": "Tired означает «уставший / устал(а)»."
+        },
+        {
+          "id": "weather-fill-4",
+          "situationRu": "Вы приглашаете подругу пройтись по парку:",
+          "sentenceBefore": "Let's take a ",
+          "sentenceAfter": ".",
+          "translationRu": "Давайте прогуляемся.",
+          "correctOption": "walk",
+          "options": [
+            "walk",
+            "day",
+            "warm"
+          ],
+          "explanationRu": "Take a walk — «прогуляться»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "weather-tile-1",
+          "promptRu": "Сегодня солнечно",
+          "correctWords": [
+            "It",
+            "is",
+            "sunny",
+            "today"
+          ],
+          "extraWords": [
+            "cold"
+          ],
+          "mistakeHint": "Сначала «It is», затем «sunny» и «today»."
+        },
+        {
+          "id": "weather-tile-2",
+          "promptRu": "Какой прекрасный день",
+          "correctWords": [
+            "What",
+            "a",
+            "lovely",
+            "day"
+          ],
+          "extraWords": [
+            "warm"
+          ],
+          "mistakeHint": "What a (какой) — lovely (прекрасный) — day (день)."
+        },
+        {
+          "id": "weather-tile-3",
+          "promptRu": "Я чувствую себя прекрасно",
+          "correctWords": [
+            "I",
+            "feel",
+            "great"
+          ],
+          "extraWords": [
+            "tired"
+          ],
+          "mistakeHint": "I — feel (чувствую себя) — great (прекрасно)."
+        },
+        {
+          "id": "weather-tile-4",
+          "promptRu": "Давайте прогуляемся",
+          "correctWords": [
+            "Let's",
+            "take",
+            "a",
+            "walk"
+          ],
+          "extraWords": [
+            "day"
+          ],
+          "mistakeHint": "Let's (давайте) — take a walk (прогуляемся)."
+        },
+        {
+          "id": "weather-tile-5",
+          "promptRu": "Сегодня холодно",
+          "correctWords": [
+            "It",
+            "is",
+            "cold",
+            "today"
+          ],
+          "extraWords": [
+            "sunny"
+          ],
+          "mistakeHint": "It is — cold (холодно) — today (сегодня)."
+        }
+      ],
+      "dialogue": {
+        "title": "Утренняя встреча во дворе",
+        "partnerRole": "Знакомый",
+        "settingRu": "Вы вышли утром из дома. На улице тепло и светит солнце.",
+        "turns": [
+          {
+            "id": "weather-dlg-1",
+            "partnerEn": "Good morning! What a lovely day!",
+            "partnerRu": "Доброе утро! Какой прекрасный день!",
+            "goalRu": "Согласитесь и скажите, что сегодня солнечно",
+            "correctReplyEn": "Yes! It is sunny today.",
+            "options": [
+              {
+                "en": "Yes! It is sunny today.",
+                "hintRu": "Да! Сегодня солнечно."
+              },
+              {
+                "en": "It is raining.",
+                "hintRu": "Идёт дождь."
+              },
+              {
+                "en": "It is cold today.",
+                "hintRu": "Сегодня холодно."
+              }
+            ],
+            "feedbackRu": "Отлично! Очень естественное начало разговора."
+          },
+          {
+            "id": "weather-dlg-2",
+            "partnerEn": "How are you feeling today?",
+            "partnerRu": "Как вы себя чувствуете сегодня?",
+            "goalRu": "Скажите, что чувствуете себя прекрасно",
+            "correctReplyEn": "I feel great!",
+            "options": [
+              {
+                "en": "I feel great!",
+                "hintRu": "Я чувствую себя прекрасно!"
+              },
+              {
+                "en": "I am a bit tired.",
+                "hintRu": "Я немного устал(а)."
+              }
+            ],
+            "feedbackRu": "Замечательно! Приятно слышать."
+          },
+          {
+            "id": "weather-dlg-3",
+            "partnerEn": "The park is very nice right now.",
+            "partnerRu": "В парке сейчас очень хорошо.",
+            "goalRu": "Предложите прогуляться",
+            "correctReplyEn": "Let's take a walk!",
+            "options": [
+              {
+                "en": "Let's take a walk!",
+                "hintRu": "Давайте прогуляемся!"
+              },
+              {
+                "en": "Goodbye, see you.",
+                "hintRu": "До свидания, до встречи."
+              }
+            ],
+            "feedbackRu": "Прекрасно! Первая неделя курса завершена на отличной ноте."
+          }
+        ],
+        "closingEn": "With pleasure! Let's go.",
+        "closingRu": "С удовольствием! Пойдёмте."
+      }
+    },
+    {
+      "id": "transport",
+      "order": 8,
+      "weekLabel": "Неделя 2",
+      "title": "Транспорт и дорога",
+      "subtitle": "Как найти остановку, купить билет и понять направление",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Три главных слова направления",
+        "body": "Чтобы понять дорогу, достаточно запомнить всего три слова: straight (прямо), left (налево) и right (направо). А для поездки в автобусе или такси просто назовите место после слова «to» (в / до).",
+        "keyPoints": [
+          "«To the city center» — «В центр города» (слово to указывает направление).",
+          "«Next stop, please» — спокойная просьба остановиться на следующей остановке.",
+          "«Is it far?» — удобный вопрос «Это далеко?»."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «straight» (прямо)",
+          "text": "Буквы «gh» в середине не читаются — слово произносится просто «стрэйт»."
+        },
+        "example": {
+          "en": "Go straight ahead",
+          "ru": "Идите прямо вперёд",
+          "note": "Эту фразу чаще всего говорят, когда объясняют дорогу."
+        }
+      },
+      "phrases": [
+        {
+          "id": "transport-1",
+          "en": "Where is the bus stop?",
+          "ru": "Где автобусная остановка?",
+          "transcriptionRu": "Вэ́а из зэ бас стоп?",
+          "usageNote": "Удобно спросить на улице.",
+          "wordBreakdown": [
+            {
+              "en": "Where is",
+              "ru": "где находится"
+            },
+            {
+              "en": "the bus stop",
+              "ru": "автобусная остановка"
+            }
+          ],
+          "memoryTip": "Bus («бас») — автобус, stop («стоп») — остановка."
+        },
+        {
+          "id": "transport-2",
+          "en": "To the city center",
+          "ru": "В центр города",
+          "transcriptionRu": "Ту зэ си́ти сэ́нтэ",
+          "usageNote": "Короткая фраза для таксиста или водителя.",
+          "wordBreakdown": [
+            {
+              "en": "To",
+              "ru": "в / к"
+            },
+            {
+              "en": "the city center",
+              "ru": "центру города"
+            }
+          ],
+          "memoryTip": "City («си́ти») — город, center («сэ́нтэ») — центр."
+        },
+        {
+          "id": "transport-3",
+          "en": "One ticket to the center",
+          "ru": "Один билет до центра",
+          "transcriptionRu": "Ван ти́кет ту зэ сэ́нтэ",
+          "usageNote": "В автобусе или на станции.",
+          "wordBreakdown": [
+            {
+              "en": "One ticket",
+              "ru": "один билет"
+            },
+            {
+              "en": "to the center",
+              "ru": "до центра"
+            }
+          ],
+          "memoryTip": "One ticket + to + нужное место."
+        },
+        {
+          "id": "transport-4",
+          "en": "Next stop, please",
+          "ru": "На следующей остановке, пожалуйста",
+          "transcriptionRu": "Нэкст стоп, плиз",
+          "usageNote": "Когда нужно выйти из маршрутки или такси.",
+          "wordBreakdown": [
+            {
+              "en": "Next",
+              "ru": "следующая"
+            },
+            {
+              "en": "stop",
+              "ru": "остановка"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Next («нэкст») — следующий."
+        },
+        {
+          "id": "transport-5",
+          "en": "Go straight ahead",
+          "ru": "Идите прямо вперёд",
+          "transcriptionRu": "Го́у стрэйт эхэ́д",
+          "usageNote": "Так вам могут подсказать дорогу.",
+          "wordBreakdown": [
+            {
+              "en": "Go",
+              "ru": "идите"
+            },
+            {
+              "en": "straight ahead",
+              "ru": "прямо вперёд"
+            }
+          ],
+          "memoryTip": "Go («го́у») — идите, езжайте."
+        },
+        {
+          "id": "transport-6",
+          "en": "Turn left here",
+          "ru": "Поверните здесь налево",
+          "transcriptionRu": "Тён лэфт хи́а",
+          "usageNote": "Понимание указаний дороги.",
+          "wordBreakdown": [
+            {
+              "en": "Turn",
+              "ru": "поверните"
+            },
+            {
+              "en": "left",
+              "ru": "налево"
+            },
+            {
+              "en": "here",
+              "ru": "здесь"
+            }
+          ],
+          "memoryTip": "Left («лэфт») — налево (оба начинаются на «л»!)."
+        },
+        {
+          "id": "transport-7",
+          "en": "Turn right there",
+          "ru": "Поверните там направо",
+          "transcriptionRu": "Тён райт зэ́а",
+          "usageNote": "Понимание указаний дороги.",
+          "wordBreakdown": [
+            {
+              "en": "Turn",
+              "ru": "поверните"
+            },
+            {
+              "en": "right",
+              "ru": "направо"
+            },
+            {
+              "en": "there",
+              "ru": "там"
+            }
+          ],
+          "memoryTip": "Right («райт») — направо (и также «правильно»)."
+        },
+        {
+          "id": "transport-8",
+          "en": "Is it far from here?",
+          "ru": "Это далеко отсюда?",
+          "transcriptionRu": "Из ит фар фром хи́а?",
+          "usageNote": "Чтобы понять, идти пешком или ехать на транспорте.",
+          "wordBreakdown": [
+            {
+              "en": "Is it far",
+              "ru": "это далеко"
+            },
+            {
+              "en": "from here",
+              "ru": "отсюда"
+            }
+          ],
+          "memoryTip": "Far («фар») — далеко, here («хи́а») — здесь."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "transport-fill-1",
+          "situationRu": "Вы ищете автобусную остановку и спрашиваете прохожего:",
+          "sentenceBefore": "Where is the ",
+          "sentenceAfter": " stop?",
+          "translationRu": "Где автобусная остановка?",
+          "correctOption": "bus",
+          "options": [
+            "bus",
+            "left",
+            "far"
+          ],
+          "explanationRu": "Bus stop означает «автобусная остановка»."
+        },
+        {
+          "id": "transport-fill-2",
+          "situationRu": "Вы хотите выйти на следующей остановке:",
+          "sentenceBefore": "",
+          "sentenceAfter": " stop, please.",
+          "translationRu": "На следующей остановке, пожалуйста.",
+          "correctOption": "Next",
+          "options": [
+            "Next",
+            "Turn",
+            "Far"
+          ],
+          "explanationRu": "Next stop — «следующая остановка»."
+        },
+        {
+          "id": "transport-fill-3",
+          "situationRu": "Вы спрашиваете, далеко ли до музея:",
+          "sentenceBefore": "Is it ",
+          "sentenceAfter": " from here?",
+          "translationRu": "Это далеко отсюда?",
+          "correctOption": "far",
+          "options": [
+            "far",
+            "bus",
+            "left"
+          ],
+          "explanationRu": "Far означает «далеко»."
+        },
+        {
+          "id": "transport-fill-4",
+          "situationRu": "Вы садитесь в такси и называете направление:",
+          "sentenceBefore": "To the city ",
+          "sentenceAfter": ", please.",
+          "translationRu": "В центр города, пожалуйста.",
+          "correctOption": "center",
+          "options": [
+            "center",
+            "stop",
+            "right"
+          ],
+          "explanationRu": "City center — «центр города»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "transport-tile-1",
+          "promptRu": "Где автобусная остановка?",
+          "correctWords": [
+            "Where",
+            "is",
+            "the",
+            "bus",
+            "stop?"
+          ],
+          "extraWords": [
+            "far"
+          ],
+          "mistakeHint": "Where is — the bus stop?"
+        },
+        {
+          "id": "transport-tile-2",
+          "promptRu": "На следующей остановке, пожалуйста",
+          "correctWords": [
+            "Next",
+            "stop,",
+            "please"
+          ],
+          "extraWords": [
+            "bus"
+          ],
+          "mistakeHint": "Next (следующая) — stop, (остановка) — please."
+        },
+        {
+          "id": "transport-tile-3",
+          "promptRu": "Это далеко отсюда?",
+          "correctWords": [
+            "Is",
+            "it",
+            "far",
+            "from",
+            "here?"
+          ],
+          "extraWords": [
+            "there"
+          ],
+          "mistakeHint": "Is it far (это далеко) — from here? (отсюда)."
+        },
+        {
+          "id": "transport-tile-4",
+          "promptRu": "Поверните здесь налево",
+          "correctWords": [
+            "Turn",
+            "left",
+            "here"
+          ],
+          "extraWords": [
+            "right"
+          ],
+          "mistakeHint": "Turn (поверните) — left (налево) — here (здесь)."
+        },
+        {
+          "id": "transport-tile-5",
+          "promptRu": "В центр города",
+          "correctWords": [
+            "To",
+            "the",
+            "city",
+            "center"
+          ],
+          "extraWords": [
+            "bus"
+          ],
+          "mistakeHint": "To (в) — the city center (центр города)."
+        }
+      ],
+      "dialogue": {
+        "title": "Поездка в центр города",
+        "partnerRole": "Водитель",
+        "settingRu": "Вы садитесь в небольшой городской автобус и хотите доехать до центра.",
+        "turns": [
+          {
+            "id": "transport-dlg-1",
+            "partnerEn": "Hello! Where are you going?",
+            "partnerRu": "Здравствуйте! Куда вы едете?",
+            "goalRu": "Попросите один билет до центра",
+            "correctReplyEn": "One ticket to the center, please.",
+            "options": [
+              {
+                "en": "One ticket to the center, please.",
+                "hintRu": "Один билет до центра, пожалуйста."
+              },
+              {
+                "en": "Turn left here.",
+                "hintRu": "Поверните здесь налево."
+              },
+              {
+                "en": "I am a bit tired.",
+                "hintRu": "Я немного устал(а)."
+              }
+            ],
+            "feedbackRu": "Отлично! Водитель сразу всё понял."
+          },
+          {
+            "id": "transport-dlg-2",
+            "partnerEn": "Here is your ticket. Please take a seat.",
+            "partnerRu": "Вот ваш билет. Пожалуйста, садитесь.",
+            "goalRu": "Спросите, далеко ли ехать",
+            "correctReplyEn": "Thank you! Is it far from here?",
+            "options": [
+              {
+                "en": "Thank you! Is it far from here?",
+                "hintRu": "Спасибо! Это далеко отсюда?"
+              },
+              {
+                "en": "Where is the bus stop?",
+                "hintRu": "Где автобусная остановка?"
+              }
+            ],
+            "feedbackRu": "Верно! Очень удобный вопрос в дороге."
+          },
+          {
+            "id": "transport-dlg-3",
+            "partnerEn": "No, about ten minutes. We are almost there.",
+            "partnerRu": "Нет, около десяти минут. Мы почти приехали.",
+            "goalRu": "Попросите остановиться на следующей остановке",
+            "correctReplyEn": "Next stop, please.",
+            "options": [
+              {
+                "en": "Next stop, please.",
+                "hintRu": "На следующей остановке, пожалуйста."
+              },
+              {
+                "en": "Go straight ahead.",
+                "hintRu": "Идите прямо вперёд."
+              }
+            ],
+            "feedbackRu": "Браво! Вы уверенно добрались до центра."
+          }
+        ],
+        "closingEn": "Right here! Have a nice day.",
+        "closingRu": "Вот здесь! Хорошего дня."
+      }
+    },
+    {
+      "id": "hotel-stay",
+      "order": 9,
+      "weekLabel": "Неделя 2",
+      "title": "В отеле и жильё",
+      "subtitle": "Заселение, Wi-Fi, завтрак и бытовые просьбы в номере",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Спокойное общение в отеле",
+        "body": "При заселении достаточно сказать «I have a reservation» (У меня есть бронь). А если в номере нужно дополнительное полотенце или подушка, начните со слова «Another...» (Ещё одно...).",
+        "keyPoints": [
+          "«I have a reservation» — главная фраза на стойке регистрации.",
+          "«Another towel, please» — вежливая просьба принести ещё одно полотенце.",
+          "«Everything is fine» — короткий ответ «Всё отлично»."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «reservation» (бронь)",
+          "text": "Окончание -tion всегда читается как «шн». Поэтому reservation звучит «рэзэвэ́йшн»."
+        },
+        "example": {
+          "en": "I have a reservation",
+          "ru": "У меня есть бронь",
+          "note": "После этой фразы можно просто протянуть паспорт."
+        }
+      },
+      "phrases": [
+        {
+          "id": "hotel-1",
+          "en": "I have a reservation",
+          "ru": "У меня есть бронь",
+          "transcriptionRu": "Ай хэв э рэзэвэ́йшн",
+          "usageNote": "Говорят при заселении в отель.",
+          "wordBreakdown": [
+            {
+              "en": "I have",
+              "ru": "у меня есть"
+            },
+            {
+              "en": "a reservation",
+              "ru": "бронь"
+            }
+          ],
+          "memoryTip": "«Рэзэвэ́йшн» похоже на русское «резерв»."
+        },
+        {
+          "id": "hotel-2",
+          "en": "Where is my room?",
+          "ru": "Где мой номер?",
+          "transcriptionRu": "Вэ́а из май рум?",
+          "usageNote": "Когда вам выдали ключ от номера.",
+          "wordBreakdown": [
+            {
+              "en": "Where is",
+              "ru": "где находится"
+            },
+            {
+              "en": "my room",
+              "ru": "мой номер / комната"
+            }
+          ],
+          "memoryTip": "Room («рум») — комната, номер."
+        },
+        {
+          "id": "hotel-3",
+          "en": "What is the Wi-Fi password?",
+          "ru": "Какой пароль от Wi-Fi?",
+          "transcriptionRu": "Вот из зэ вай-фа́й па́свёд?",
+          "usageNote": "Чтобы подключить телефон к интернету в отеле.",
+          "wordBreakdown": [
+            {
+              "en": "What is",
+              "ru": "какой"
+            },
+            {
+              "en": "the Wi-Fi password",
+              "ru": "пароль от Wi-Fi"
+            }
+          ],
+          "memoryTip": "Password («па́свёд») — пароль."
+        },
+        {
+          "id": "hotel-4",
+          "en": "Breakfast is included",
+          "ru": "Завтрак включён",
+          "transcriptionRu": "Брэ́кфэст из инклу́дид",
+          "usageNote": "Частая информация при заселении.",
+          "wordBreakdown": [
+            {
+              "en": "Breakfast",
+              "ru": "завтрак"
+            },
+            {
+              "en": "is included",
+              "ru": "включён"
+            }
+          ],
+          "memoryTip": "Breakfast («брэ́кфэст») — завтрак."
+        },
+        {
+          "id": "hotel-5",
+          "en": "Another towel, please",
+          "ru": "Ещё одно полотенце, пожалуйста",
+          "transcriptionRu": "Эна́зэ та́уэл, плиз",
+          "usageNote": "Вежливая просьба на ресепшене или горничной.",
+          "wordBreakdown": [
+            {
+              "en": "Another",
+              "ru": "ещё одно"
+            },
+            {
+              "en": "towel",
+              "ru": "полотенце"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Another («эна́зэ») — ещё один, другой."
+        },
+        {
+          "id": "hotel-6",
+          "en": "The key doesn't work",
+          "ru": "Ключ не работает",
+          "transcriptionRu": "Зэ ки дазнт вёк",
+          "usageNote": "Если размагнитилась ключ-карта от номера.",
+          "wordBreakdown": [
+            {
+              "en": "The key",
+              "ru": "ключ"
+            },
+            {
+              "en": "doesn't work",
+              "ru": "не работает"
+            }
+          ],
+          "memoryTip": "Key («ки») — ключ, work («вёк») — работать."
+        },
+        {
+          "id": "hotel-7",
+          "en": "Check-out is at noon",
+          "ru": "Выезд в полдень (12:00)",
+          "transcriptionRu": "Чек-а́ут из эт нун",
+          "usageNote": "Полезно знать время выезда из отеля.",
+          "wordBreakdown": [
+            {
+              "en": "Check-out",
+              "ru": "выезд"
+            },
+            {
+              "en": "is at noon",
+              "ru": "в полдень"
+            }
+          ],
+          "memoryTip": "Noon («нун») — ровно 12 часов дня."
+        },
+        {
+          "id": "hotel-8",
+          "en": "Everything is fine",
+          "ru": "Всё хорошо / всё в порядке",
+          "transcriptionRu": "Э́врисин из файн",
+          "usageNote": "Когда персонал спрашивает, всё ли вам нравится.",
+          "wordBreakdown": [
+            {
+              "en": "Everything",
+              "ru": "всё"
+            },
+            {
+              "en": "is fine",
+              "ru": "хорошо"
+            }
+          ],
+          "memoryTip": "Fine («файн») — хорошо, отлично."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "hotel-fill-1",
+          "situationRu": "Вы приехали в отель и подходите к стойке регистрации:",
+          "sentenceBefore": "I have a ",
+          "sentenceAfter": ".",
+          "translationRu": "У меня есть бронь.",
+          "correctOption": "reservation",
+          "options": [
+            "reservation",
+            "towel",
+            "noon"
+          ],
+          "explanationRu": "Reservation означает «бронь»."
+        },
+        {
+          "id": "hotel-fill-2",
+          "situationRu": "Вы хотите подключить телефон к интернету в номере:",
+          "sentenceBefore": "What is the Wi-Fi ",
+          "sentenceAfter": "?",
+          "translationRu": "Какой пароль от Wi-Fi?",
+          "correctOption": "password",
+          "options": [
+            "password",
+            "breakfast",
+            "key"
+          ],
+          "explanationRu": "Password означает «пароль»."
+        },
+        {
+          "id": "hotel-fill-3",
+          "situationRu": "Вам нужно ещё одно полотенце в номер:",
+          "sentenceBefore": "Another ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Ещё одно полотенце, пожалуйста.",
+          "correctOption": "towel",
+          "options": [
+            "towel",
+            "room",
+            "fine"
+          ],
+          "explanationRu": "Towel означает «полотенце»."
+        },
+        {
+          "id": "hotel-fill-4",
+          "situationRu": "Ключ-карта не открывает дверь номера:",
+          "sentenceBefore": "The ",
+          "sentenceAfter": " doesn't work.",
+          "translationRu": "Ключ не работает.",
+          "correctOption": "key",
+          "options": [
+            "key",
+            "noon",
+            "breakfast"
+          ],
+          "explanationRu": "Key означает «ключ»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "hotel-tile-1",
+          "promptRu": "У меня есть бронь",
+          "correctWords": [
+            "I",
+            "have",
+            "a",
+            "reservation"
+          ],
+          "extraWords": [
+            "room"
+          ],
+          "mistakeHint": "I have (у меня есть) — a reservation (бронь)."
+        },
+        {
+          "id": "hotel-tile-2",
+          "promptRu": "Где мой номер?",
+          "correctWords": [
+            "Where",
+            "is",
+            "my",
+            "room?"
+          ],
+          "extraWords": [
+            "key"
+          ],
+          "mistakeHint": "Where is (где) — my room? (мой номер)."
+        },
+        {
+          "id": "hotel-tile-3",
+          "promptRu": "Ещё одно полотенце, пожалуйста",
+          "correctWords": [
+            "Another",
+            "towel,",
+            "please"
+          ],
+          "extraWords": [
+            "one"
+          ],
+          "mistakeHint": "Another (ещё одно) — towel, (полотенце) — please."
+        },
+        {
+          "id": "hotel-tile-4",
+          "promptRu": "Всё хорошо",
+          "correctWords": [
+            "Everything",
+            "is",
+            "fine"
+          ],
+          "extraWords": [
+            "very"
+          ],
+          "mistakeHint": "Everything (всё) — is fine (хорошо)."
+        },
+        {
+          "id": "hotel-tile-5",
+          "promptRu": "Завтрак включён",
+          "correctWords": [
+            "Breakfast",
+            "is",
+            "included"
+          ],
+          "extraWords": [
+            "at"
+          ],
+          "mistakeHint": "Breakfast (завтрак) — is included (включён)."
+        }
+      ],
+      "dialogue": {
+        "title": "Заселение в отель",
+        "partnerRole": "Администратор",
+        "settingRu": "Вы приехали в отель и подходите к стойке регистрации.",
+        "turns": [
+          {
+            "id": "hotel-dlg-1",
+            "partnerEn": "Welcome! How can I help you?",
+            "partnerRu": "Добро пожаловать! Чем я могу вам помочь?",
+            "goalRu": "Скажите, что у вас есть бронь",
+            "correctReplyEn": "Hello! I have a reservation.",
+            "options": [
+              {
+                "en": "Hello! I have a reservation.",
+                "hintRu": "Здравствуйте! У меня есть бронь."
+              },
+              {
+                "en": "Another towel, please.",
+                "hintRu": "Ещё одно полотенце, пожалуйста."
+              },
+              {
+                "en": "Check-out is at noon.",
+                "hintRu": "Выезд в полдень."
+              }
+            ],
+            "feedbackRu": "Отлично! Администратор сразу нашёл вашу бронь."
+          },
+          {
+            "id": "hotel-dlg-2",
+            "partnerEn": "Here is your key. Breakfast is included at eight o'clock.",
+            "partnerRu": "Вот ваш ключ. Завтрак включён, в восемь часов.",
+            "goalRu": "Спросите пароль от Wi-Fi",
+            "correctReplyEn": "Thank you! What is the Wi-Fi password?",
+            "options": [
+              {
+                "en": "Thank you! What is the Wi-Fi password?",
+                "hintRu": "Спасибо! Какой пароль от Wi-Fi?"
+              },
+              {
+                "en": "The key doesn't work.",
+                "hintRu": "Ключ не работает."
+              }
+            ],
+            "feedbackRu": "Замечательно! Очень нужный вопрос при заселении."
+          },
+          {
+            "id": "hotel-dlg-3",
+            "partnerEn": "It is written on your key card. Is everything okay?",
+            "partnerRu": "Он написан на вашей ключ-карте. Всё в порядке?",
+            "goalRu": "Ответьте, что всё отлично",
+            "correctReplyEn": "Yes, everything is fine. Thank you!",
+            "options": [
+              {
+                "en": "Yes, everything is fine. Thank you!",
+                "hintRu": "Да, всё отлично. Спасибо!"
+              },
+              {
+                "en": "I am lost.",
+                "hintRu": "Я заблудился."
+              }
+            ],
+            "feedbackRu": "Браво! Заселение прошло спокойно и уверенно."
+          }
+        ],
+        "closingEn": "Enjoy your stay!",
+        "closingRu": "Приятного проживания!"
+      }
+    },
+    {
+      "id": "groceries",
+      "order": 10,
+      "weekLabel": "Неделя 2",
+      "title": "На рынке и за продуктами",
+      "subtitle": "Как выбрать свежие продукты, спросить о наличии и завершить покупку",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Как спрашивать «У вас есть...?»",
+        "body": "Чтобы спросить в магазине или на рынке, есть ли нужный продукт, начните с простой связки «Do you have...» (У вас есть...?). Например: «Do you have cheese?» (У вас есть сыр?).",
+        "keyPoints": [
+          "«Do you have...?» — «У вас есть...?» (подставьте любой продукт).",
+          "«Without sugar, please» — «Без сахара, пожалуйста» (without = без).",
+          "«That is all, thank you» — вежливый знак продавцу, что покупка закончена."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «sugar» (сахар)",
+          "text": "Первая буква «s» в слове sugar читается как мягкое «ш» — «шу́гэ»."
+        },
+        "example": {
+          "en": "Do you have cheese?",
+          "ru": "У вас есть сыр?",
+          "note": "Замените cheese на bread (хлеб) или apples (яблоки) — и получите новый вопрос."
+        }
+      },
+      "phrases": [
+        {
+          "id": "groceries-1",
+          "en": "Fresh bread, please",
+          "ru": "Свежий хлеб, пожалуйста",
+          "transcriptionRu": "Фрэш брэд, плиз",
+          "usageNote": "В пекарне или продуктовом магазине.",
+          "wordBreakdown": [
+            {
+              "en": "Fresh",
+              "ru": "свежий"
+            },
+            {
+              "en": "bread",
+              "ru": "хлеб"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Fresh («фрэш») — свежий (как свежевыжатый сок «фреш»)."
+        },
+        {
+          "id": "groceries-2",
+          "en": "Half a kilo of apples",
+          "ru": "Полкило яблок",
+          "transcriptionRu": "Хаф э ки́лоу ов эплз",
+          "usageNote": "Удобно на рынке или в овощном отделе.",
+          "wordBreakdown": [
+            {
+              "en": "Half a kilo",
+              "ru": "полкило"
+            },
+            {
+              "en": "of apples",
+              "ru": "яблок"
+            }
+          ],
+          "memoryTip": "Kilo («ки́лоу») — килограмм, half («хаф») — половина."
+        },
+        {
+          "id": "groceries-3",
+          "en": "Is it fresh?",
+          "ru": "Это свежее?",
+          "transcriptionRu": "Из ит фрэш?",
+          "usageNote": "Короткий и практичный вопрос на рынке.",
+          "wordBreakdown": [
+            {
+              "en": "Is it",
+              "ru": "это есть"
+            },
+            {
+              "en": "fresh",
+              "ru": "свежее"
+            }
+          ],
+          "memoryTip": "Всего три коротких слова: «Из ит фрэш?»."
+        },
+        {
+          "id": "groceries-4",
+          "en": "Without sugar, please",
+          "ru": "Без сахара, пожалуйста",
+          "transcriptionRu": "Виза́ут шу́гэ, плиз",
+          "usageNote": "Для напитков, йогурта или выпечки.",
+          "wordBreakdown": [
+            {
+              "en": "Without",
+              "ru": "без"
+            },
+            {
+              "en": "sugar",
+              "ru": "сахара"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Without («виза́ут») — «без»."
+        },
+        {
+          "id": "groceries-5",
+          "en": "Do you have cheese?",
+          "ru": "У вас есть сыр?",
+          "transcriptionRu": "Ду ю хэв чиз?",
+          "usageNote": "Спросить о наличии продукта.",
+          "wordBreakdown": [
+            {
+              "en": "Do you have",
+              "ru": "у вас есть"
+            },
+            {
+              "en": "cheese",
+              "ru": "сыр"
+            }
+          ],
+          "memoryTip": "Cheese («чиз») — сыр (как улыбка «чиз» на фото)."
+        },
+        {
+          "id": "groceries-6",
+          "en": "Anything else?",
+          "ru": "Что-нибудь ещё?",
+          "transcriptionRu": "Э́нисин элс?",
+          "usageNote": "Этот вопрос почти всегда задаёт продавец.",
+          "wordBreakdown": [
+            {
+              "en": "Anything",
+              "ru": "что-нибудь"
+            },
+            {
+              "en": "else",
+              "ru": "ещё"
+            }
+          ],
+          "memoryTip": "Когда слышите «э́нисин элс?», продавец спрашивает, нужно ли ещё что-то."
+        },
+        {
+          "id": "groceries-7",
+          "en": "That is all, thank you",
+          "ru": "Это всё, спасибо",
+          "transcriptionRu": "Зэт из ол, сэнк ю",
+          "usageNote": "Вежливый ответ на «Anything else?».",
+          "wordBreakdown": [
+            {
+              "en": "That is all",
+              "ru": "это всё"
+            },
+            {
+              "en": "thank you",
+              "ru": "спасибо"
+            }
+          ],
+          "memoryTip": "All («ол») означает «всё»."
+        },
+        {
+          "id": "groceries-8",
+          "en": "Keep the change",
+          "ru": "Сдачи не надо",
+          "transcriptionRu": "Кип зэ чэйндж",
+          "usageNote": "Когда хотите оставить небольшую мелочь на чай.",
+          "wordBreakdown": [
+            {
+              "en": "Keep",
+              "ru": "оставьте себе"
+            },
+            {
+              "en": "the change",
+              "ru": "сдачу"
+            }
+          ],
+          "memoryTip": "Change («чэйндж») — сдача, мелочь."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "groceries-fill-1",
+          "situationRu": "Вы в пекарне просите свежий хлеб:",
+          "sentenceBefore": "Fresh ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Свежий хлеб, пожалуйста.",
+          "correctOption": "bread",
+          "options": [
+            "bread",
+            "sugar",
+            "change"
+          ],
+          "explanationRu": "Bread означает «хлеб»."
+        },
+        {
+          "id": "groceries-fill-2",
+          "situationRu": "Вы спрашиваете продавца, есть ли сыр:",
+          "sentenceBefore": "Do you have ",
+          "sentenceAfter": "?",
+          "translationRu": "У вас есть сыр?",
+          "correctOption": "cheese",
+          "options": [
+            "cheese",
+            "else",
+            "all"
+          ],
+          "explanationRu": "Cheese означает «сыр»."
+        },
+        {
+          "id": "groceries-fill-3",
+          "situationRu": "Вы просите напиток без сахара:",
+          "sentenceBefore": "Without ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Без сахара, пожалуйста.",
+          "correctOption": "sugar",
+          "options": [
+            "sugar",
+            "kilo",
+            "fresh"
+          ],
+          "explanationRu": "Without sugar — «без сахара»."
+        },
+        {
+          "id": "groceries-fill-4",
+          "situationRu": "Продавец спрашивает «Anything else?», и вы завершаете покупку:",
+          "sentenceBefore": "That is ",
+          "sentenceAfter": ", thank you.",
+          "translationRu": "Это всё, спасибо.",
+          "correctOption": "all",
+          "options": [
+            "all",
+            "fresh",
+            "bread"
+          ],
+          "explanationRu": "That is all — «Это всё»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "groceries-tile-1",
+          "promptRu": "У вас есть сыр?",
+          "correctWords": [
+            "Do",
+            "you",
+            "have",
+            "cheese?"
+          ],
+          "extraWords": [
+            "is"
+          ],
+          "mistakeHint": "Do you have (у вас есть) — cheese? (сыр)."
+        },
+        {
+          "id": "groceries-tile-2",
+          "promptRu": "Это свежее?",
+          "correctWords": [
+            "Is",
+            "it",
+            "fresh?"
+          ],
+          "extraWords": [
+            "all"
+          ],
+          "mistakeHint": "Is it (это) — fresh? (свежее)."
+        },
+        {
+          "id": "groceries-tile-3",
+          "promptRu": "Без сахара, пожалуйста",
+          "correctWords": [
+            "Without",
+            "sugar,",
+            "please"
+          ],
+          "extraWords": [
+            "no"
+          ],
+          "mistakeHint": "Without (без) — sugar, (сахара) — please."
+        },
+        {
+          "id": "groceries-tile-4",
+          "promptRu": "Это всё, спасибо",
+          "correctWords": [
+            "That",
+            "is",
+            "all,",
+            "thank",
+            "you"
+          ],
+          "extraWords": [
+            "else"
+          ],
+          "mistakeHint": "That is all, (это всё) — thank you (спасибо)."
+        },
+        {
+          "id": "groceries-tile-5",
+          "promptRu": "Свежий хлеб, пожалуйста",
+          "correctWords": [
+            "Fresh",
+            "bread,",
+            "please"
+          ],
+          "extraWords": [
+            "cheese"
+          ],
+          "mistakeHint": "Fresh (свежий) — bread, (хлеб) — please."
+        }
+      ],
+      "dialogue": {
+        "title": "На утреннем рынке",
+        "partnerRole": "Продавец",
+        "settingRu": "Вы выбираете продукты на небольшом фермерском рынке.",
+        "turns": [
+          {
+            "id": "groceries-dlg-1",
+            "partnerEn": "Good morning! What can I get for you?",
+            "partnerRu": "Доброе утро! Что вам подать?",
+            "goalRu": "Попросите свежий хлеб",
+            "correctReplyEn": "Fresh bread, please.",
+            "options": [
+              {
+                "en": "Fresh bread, please.",
+                "hintRu": "Свежий хлеб, пожалуйста."
+              },
+              {
+                "en": "Keep the change.",
+                "hintRu": "Сдачи не надо."
+              },
+              {
+                "en": "Where is my room?",
+                "hintRu": "Где мой номер?"
+              }
+            ],
+            "feedbackRu": "Отлично! Продавец подаёт тёплый хлеб."
+          },
+          {
+            "id": "groceries-dlg-2",
+            "partnerEn": "Here you are! Anything else?",
+            "partnerRu": "Вот, пожалуйста! Что-нибудь ещё?",
+            "goalRu": "Спросите, есть ли сыр",
+            "correctReplyEn": "Do you have cheese?",
+            "options": [
+              {
+                "en": "Do you have cheese?",
+                "hintRu": "У вас есть сыр?"
+              },
+              {
+                "en": "Without sugar, please.",
+                "hintRu": "Без сахара, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Замечательно! Очень естественный диалог."
+          },
+          {
+            "id": "groceries-dlg-3",
+            "partnerEn": "Yes, here is fresh cheese. Anything else?",
+            "partnerRu": "Да, вот свежий сыр. Что-нибудь ещё?",
+            "goalRu": "Скажите, что это всё, и поблагодарите",
+            "correctReplyEn": "That is all, thank you.",
+            "options": [
+              {
+                "en": "That is all, thank you.",
+                "hintRu": "Это всё, спасибо."
+              },
+              {
+                "en": "Is it fresh?",
+                "hintRu": "Это свежее?"
+              }
+            ],
+            "feedbackRu": "Браво! Покупки на рынке дались легко."
+          }
+        ],
+        "closingEn": "Thank you! See you next time!",
+        "closingRu": "Спасибо! До следующего раза!"
+      }
+    },
+    {
+      "id": "family-home",
+      "order": 11,
+      "weekLabel": "Неделя 2",
+      "title": "Семья, внуки и дом",
+      "subtitle": "Тёплые фразы о близких, гостеприимстве и домашнем уюте",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Как тепло принимать гостей",
+        "body": "Чтобы предложить гостю чай или кофе, в английском используют вежливый вопрос «Would you like...?» (Не хотите ли вы...?). А «Welcome to our home» значит «Добро пожаловать в наш дом».",
+        "keyPoints": [
+          "«Would you like tea?» — мягкое и гостеприимное предложение.",
+          "«My son / my daughter / my grandchildren» — мой сын / моя дочь / мои внуки.",
+          "«Have a safe trip» — тёплое пожелание «Хорошей / безопасной дороги»."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «daughter» (дочь)",
+          "text": "Буквы «gh» снова не читаются — слово звучит мягко и коротко: «до́тэ»."
+        },
+        "example": {
+          "en": "Would you like tea?",
+          "ru": "Не хотите ли чаю?",
+          "note": "Вежливый способ предложить напиток или угощение."
+        }
+      },
+      "phrases": [
+        {
+          "id": "family-1",
+          "en": "My son lives nearby",
+          "ru": "Мой сын живёт неподалёку",
+          "transcriptionRu": "Май сан ливз ни́эбай",
+          "usageNote": "Когда рассказываете о семье.",
+          "wordBreakdown": [
+            {
+              "en": "My son",
+              "ru": "мой сын"
+            },
+            {
+              "en": "lives nearby",
+              "ru": "живёт рядом"
+            }
+          ],
+          "memoryTip": "Son («сан») — сын (звучит так же, как sun — солнце!)."
+        },
+        {
+          "id": "family-2",
+          "en": "My daughter called today",
+          "ru": "Моя дочь звонила сегодня",
+          "transcriptionRu": "Май до́тэ колд тудэ́й",
+          "usageNote": "Тёплая семейная новость.",
+          "wordBreakdown": [
+            {
+              "en": "My daughter",
+              "ru": "моя дочь"
+            },
+            {
+              "en": "called today",
+              "ru": "звонила сегодня"
+            }
+          ],
+          "memoryTip": "Daughter («до́тэ») — дочь."
+        },
+        {
+          "id": "family-3",
+          "en": "My grandchildren visit us",
+          "ru": "Мои внуки навещают нас",
+          "transcriptionRu": "Май грэ́ндчилдрэн ви́зит ас",
+          "usageNote": "О встречах с внуками.",
+          "wordBreakdown": [
+            {
+              "en": "My grandchildren",
+              "ru": "мои внуки"
+            },
+            {
+              "en": "visit us",
+              "ru": "навещают нас"
+            }
+          ],
+          "memoryTip": "Visit («ви́зит») — как русское слово «визит»."
+        },
+        {
+          "id": "family-4",
+          "en": "Welcome to our home",
+          "ru": "Добро пожаловать в наш дом",
+          "transcriptionRu": "Вэ́лкам ту а́уэ хо́ум",
+          "usageNote": "Когда встречаете гостей на пороге.",
+          "wordBreakdown": [
+            {
+              "en": "Welcome",
+              "ru": "добро пожаловать"
+            },
+            {
+              "en": "to our home",
+              "ru": "в наш дом"
+            }
+          ],
+          "memoryTip": "Home («хо́ум») — родной дом, уют."
+        },
+        {
+          "id": "family-5",
+          "en": "Make yourself comfortable",
+          "ru": "Устраивайтесь поудобнее",
+          "transcriptionRu": "Мэйк йосэ́лф ка́мфтэбл",
+          "usageNote": "Гостеприимная фраза для гостей.",
+          "wordBreakdown": [
+            {
+              "en": "Make yourself",
+              "ru": "сделайте себе"
+            },
+            {
+              "en": "comfortable",
+              "ru": "комфортно / удобно"
+            }
+          ],
+          "memoryTip": "Comfortable («ка́мфтэбл») — как русское «комфортно»."
+        },
+        {
+          "id": "family-6",
+          "en": "Would you like tea?",
+          "ru": "Не хотите ли чаю?",
+          "transcriptionRu": "Вуд ю лайк ти?",
+          "usageNote": "Предложить гостю чай.",
+          "wordBreakdown": [
+            {
+              "en": "Would you like",
+              "ru": "не хотите ли вы"
+            },
+            {
+              "en": "tea",
+              "ru": "чаю"
+            }
+          ],
+          "memoryTip": "«Вуд ю лайк...» — самое вежливое предложение."
+        },
+        {
+          "id": "family-7",
+          "en": "Let's sit in the garden",
+          "ru": "Давайте посидим в саду",
+          "transcriptionRu": "Лэтс сит ин зэ га́дэн",
+          "usageNote": "Приятное предложение в тёплую погоду.",
+          "wordBreakdown": [
+            {
+              "en": "Let's sit",
+              "ru": "давайте посидим"
+            },
+            {
+              "en": "in the garden",
+              "ru": "в саду"
+            }
+          ],
+          "memoryTip": "Garden («га́дэн») — сад."
+        },
+        {
+          "id": "family-8",
+          "en": "Have a safe trip",
+          "ru": "Счастливой дороги",
+          "transcriptionRu": "Хэв э сэйф трип",
+          "usageNote": "Тёплое пожелание тем, кто отправляется в путь.",
+          "wordBreakdown": [
+            {
+              "en": "Have",
+              "ru": "имейте"
+            },
+            {
+              "en": "a safe trip",
+              "ru": "безопасную поездку"
+            }
+          ],
+          "memoryTip": "Safe («сэйф») — безопасный, trip («трип») — поездка."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "family-fill-1",
+          "situationRu": "Вы встречаете гостей на пороге своего дома:",
+          "sentenceBefore": "Welcome to our ",
+          "sentenceAfter": "!",
+          "translationRu": "Добро пожаловать в наш дом!",
+          "correctOption": "home",
+          "options": [
+            "home",
+            "trip",
+            "son"
+          ],
+          "explanationRu": "Home означает «дом»."
+        },
+        {
+          "id": "family-fill-2",
+          "situationRu": "Вы предлагаете гостье чашку чая:",
+          "sentenceBefore": "Would you ",
+          "sentenceAfter": " tea?",
+          "translationRu": "Не хотите ли чаю?",
+          "correctOption": "like",
+          "options": [
+            "like",
+            "sit",
+            "visit"
+          ],
+          "explanationRu": "Would you like...? — «Не хотите ли...?»."
+        },
+        {
+          "id": "family-fill-3",
+          "situationRu": "Вы предлагаете посидеть на свежем воздухе в саду:",
+          "sentenceBefore": "Let's sit in the ",
+          "sentenceAfter": ".",
+          "translationRu": "Давайте посидим в саду.",
+          "correctOption": "garden",
+          "options": [
+            "garden",
+            "home",
+            "daughter"
+          ],
+          "explanationRu": "Garden означает «сад»."
+        },
+        {
+          "id": "family-fill-4",
+          "situationRu": "Близкие уезжают домой, и вы желаете им хорошей дороги:",
+          "sentenceBefore": "Have a safe ",
+          "sentenceAfter": "!",
+          "translationRu": "Счастливой дороги!",
+          "correctOption": "trip",
+          "options": [
+            "trip",
+            "tea",
+            "garden"
+          ],
+          "explanationRu": "Have a safe trip — «Счастливой (безопасной) дороги»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "family-tile-1",
+          "promptRu": "Добро пожаловать в наш дом",
+          "correctWords": [
+            "Welcome",
+            "to",
+            "our",
+            "home"
+          ],
+          "extraWords": [
+            "my"
+          ],
+          "mistakeHint": "Welcome (добро пожаловать) — to our home (в наш дом)."
+        },
+        {
+          "id": "family-tile-2",
+          "promptRu": "Не хотите ли чаю?",
+          "correctWords": [
+            "Would",
+            "you",
+            "like",
+            "tea?"
+          ],
+          "extraWords": [
+            "do"
+          ],
+          "mistakeHint": "Would you like (не хотите ли) — tea? (чаю)."
+        },
+        {
+          "id": "family-tile-3",
+          "promptRu": "Счастливой дороги",
+          "correctWords": [
+            "Have",
+            "a",
+            "safe",
+            "trip"
+          ],
+          "extraWords": [
+            "nice"
+          ],
+          "mistakeHint": "Have — a safe (безопасной) — trip (поездки)."
+        },
+        {
+          "id": "family-tile-4",
+          "promptRu": "Давайте посидим в саду",
+          "correctWords": [
+            "Let's",
+            "sit",
+            "in",
+            "the",
+            "garden"
+          ],
+          "extraWords": [
+            "home"
+          ],
+          "mistakeHint": "Let's sit (давайте посидим) — in the garden (в саду)."
+        },
+        {
+          "id": "family-tile-5",
+          "promptRu": "Мой сын живёт неподалёку",
+          "correctWords": [
+            "My",
+            "son",
+            "lives",
+            "nearby"
+          ],
+          "extraWords": [
+            "in"
+          ],
+          "mistakeHint": "My son (мой сын) — lives nearby (живёт неподалёку)."
+        }
+      ],
+      "dialogue": {
+        "title": "Гости на чаепитие",
+        "partnerRole": "Гостья Елена",
+        "settingRu": "К вам в гости заглянула знакомая. Вы встречаете её у двери.",
+        "turns": [
+          {
+            "id": "family-dlg-1",
+            "partnerEn": "Hello! Thank you for inviting me.",
+            "partnerRu": "Здравствуйте! Спасибо, что пригласили.",
+            "goalRu": "Пригласите её в дом",
+            "correctReplyEn": "Welcome to our home!",
+            "options": [
+              {
+                "en": "Welcome to our home!",
+                "hintRu": "Добро пожаловать в наш дом!"
+              },
+              {
+                "en": "Have a safe trip!",
+                "hintRu": "Счастливой дороги!"
+              },
+              {
+                "en": "That is all, thank you.",
+                "hintRu": "Это всё, спасибо."
+              }
+            ],
+            "feedbackRu": "Очень тепло и гостеприимно!"
+          },
+          {
+            "id": "family-dlg-2",
+            "partnerEn": "Your house is so cozy!",
+            "partnerRu": "У вас так уютно!",
+            "goalRu": "Предложите чаю",
+            "correctReplyEn": "Thank you! Would you like tea?",
+            "options": [
+              {
+                "en": "Thank you! Would you like tea?",
+                "hintRu": "Спасибо! Не хотите ли чаю?"
+              },
+              {
+                "en": "My daughter called today.",
+                "hintRu": "Моя дочь звонила сегодня."
+              }
+            ],
+            "feedbackRu": "Отлично! Настоящее гостеприимство."
+          },
+          {
+            "id": "family-dlg-3",
+            "partnerEn": "Yes, please! The weather is so warm.",
+            "partnerRu": "Да, пожалуйста! Погода такая тёплая.",
+            "goalRu": "Предложите посидеть в саду",
+            "correctReplyEn": "Let's sit in the garden.",
+            "options": [
+              {
+                "en": "Let's sit in the garden.",
+                "hintRu": "Давайте посидим в саду."
+              },
+              {
+                "en": "Check-out is at noon.",
+                "hintRu": "Выезд в полдень."
+              }
+            ],
+            "feedbackRu": "Прекрасно! Очень душевный диалог."
+          }
+        ],
+        "closingEn": "What a lovely idea!",
+        "closingRu": "Какая прекрасная идея!"
+      }
+    },
+    {
+      "id": "restaurant",
+      "order": 12,
+      "weekLabel": "Неделя 2",
+      "title": "Обед в ресторане",
+      "subtitle": "Как попросить столик, меню, посоветоваться с официантом и оплатить",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Спокойный обед без спешки",
+        "body": "В ресторане не нужно учить всё меню наизусть. Достаточно попросить столик («A table for two, please»), попросить рекомендацию («What do you recommend?») и при желании уточнить «Not spicy, please» (Не острое, пожалуйста).",
+        "keyPoints": [
+          "«A table for two, please» — столик на двоих (или for one — на одного).",
+          "«Not spicy, please» — очень полезная фраза, если вы не любите острую еду.",
+          "«Warm water, please» — тёплая вода (в ресторанах часто несут ледяную)."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «menu» (меню)",
+          "text": "В английском menu читается мягко — «мэ́нью» с ударением на первый слог."
+        },
+        "example": {
+          "en": "A table for two, please",
+          "ru": "Столик на двоих, пожалуйста",
+          "note": "Просто скажите это при входе в ресторан."
+        }
+      },
+      "phrases": [
+        {
+          "id": "restaurant-1",
+          "en": "A table for two, please",
+          "ru": "Столик на двоих, пожалуйста",
+          "transcriptionRu": "Э тэ́йбл фор ту, плиз",
+          "usageNote": "При входе в ресторан.",
+          "wordBreakdown": [
+            {
+              "en": "A table",
+              "ru": "столик"
+            },
+            {
+              "en": "for two",
+              "ru": "на двоих"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Table («тэ́йбл») — стол, for two — для двоих."
+        },
+        {
+          "id": "restaurant-2",
+          "en": "The menu, please",
+          "ru": "Меню, пожалуйста",
+          "transcriptionRu": "Зэ мэ́нью, плиз",
+          "usageNote": "Попросить меню у официанта.",
+          "wordBreakdown": [
+            {
+              "en": "The menu",
+              "ru": "меню"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Menu («мэ́нью») — почти как по-русски."
+        },
+        {
+          "id": "restaurant-3",
+          "en": "What do you recommend?",
+          "ru": "Что вы посоветуете?",
+          "transcriptionRu": "Вот ду ю рэкэмэ́нд?",
+          "usageNote": "Если трудно выбрать блюдо из меню.",
+          "wordBreakdown": [
+            {
+              "en": "What do you",
+              "ru": "что вы"
+            },
+            {
+              "en": "recommend",
+              "ru": "рекомендуете"
+            }
+          ],
+          "memoryTip": "Recommend («рэкэмэ́нд») — «рекомендовать»."
+        },
+        {
+          "id": "restaurant-4",
+          "en": "Not spicy, please",
+          "ru": "Не острое, пожалуйста",
+          "transcriptionRu": "Нот спа́йси, плиз",
+          "usageNote": "Очень полезно в путешествиях.",
+          "wordBreakdown": [
+            {
+              "en": "Not",
+              "ru": "не"
+            },
+            {
+              "en": "spicy",
+              "ru": "острое"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Spicy («спа́йси») — со специями, острое."
+        },
+        {
+          "id": "restaurant-5",
+          "en": "Warm water, please",
+          "ru": "Тёплой воды, пожалуйста",
+          "transcriptionRu": "Вом во́тэ, плиз",
+          "usageNote": "Чтобы принесли воду без льда.",
+          "wordBreakdown": [
+            {
+              "en": "Warm",
+              "ru": "тёплой"
+            },
+            {
+              "en": "water",
+              "ru": "воды"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Warm («вом») вы уже знаете из урока о погоде!"
+        },
+        {
+          "id": "restaurant-6",
+          "en": "Soup and salad",
+          "ru": "Суп и салат",
+          "transcriptionRu": "Суп энд сэ́лэд",
+          "usageNote": "Простой и понятный заказ на обед.",
+          "wordBreakdown": [
+            {
+              "en": "Soup",
+              "ru": "суп"
+            },
+            {
+              "en": "and",
+              "ru": "и"
+            },
+            {
+              "en": "salad",
+              "ru": "салат"
+            }
+          ],
+          "memoryTip": "Оба слова звучат почти точно так же, как по-русски."
+        },
+        {
+          "id": "restaurant-7",
+          "en": "Can we pay together?",
+          "ru": "Можем мы заплатить вместе?",
+          "transcriptionRu": "Кэн ви пэй тугэ́зэ?",
+          "usageNote": "Когда обедаете вдвоём или семьёй.",
+          "wordBreakdown": [
+            {
+              "en": "Can we pay",
+              "ru": "можем мы заплатить"
+            },
+            {
+              "en": "together",
+              "ru": "вместе"
+            }
+          ],
+          "memoryTip": "Pay («пэй») — платить, together («тугэ́зэ») — вместе."
+        },
+        {
+          "id": "restaurant-8",
+          "en": "Thank you for dinner",
+          "ru": "Спасибо за ужин",
+          "transcriptionRu": "Сэнк ю фор ди́нэ",
+          "usageNote": "Тёплая благодарность в ресторане или в гостях.",
+          "wordBreakdown": [
+            {
+              "en": "Thank you",
+              "ru": "спасибо"
+            },
+            {
+              "en": "for dinner",
+              "ru": "за ужин"
+            }
+          ],
+          "memoryTip": "Dinner («ди́нэ») — ужин (или главный вечерний приём пищи)."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "restaurant-fill-1",
+          "situationRu": "Вы заходите в ресторан вдвоём и просите столик:",
+          "sentenceBefore": "A ",
+          "sentenceAfter": " for two, please.",
+          "translationRu": "Столик на двоих, пожалуйста.",
+          "correctOption": "table",
+          "options": [
+            "table",
+            "menu",
+            "soup"
+          ],
+          "explanationRu": "Table означает «столик»."
+        },
+        {
+          "id": "restaurant-fill-2",
+          "situationRu": "Вы хотите, чтобы блюдо было не острым:",
+          "sentenceBefore": "Not ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Не острое, пожалуйста.",
+          "correctOption": "spicy",
+          "options": [
+            "spicy",
+            "warm",
+            "dinner"
+          ],
+          "explanationRu": "Spicy означает «острое»."
+        },
+        {
+          "id": "restaurant-fill-3",
+          "situationRu": "Вы просите официанта посоветовать блюдо:",
+          "sentenceBefore": "What do you ",
+          "sentenceAfter": "?",
+          "translationRu": "Что вы посоветуете?",
+          "correctOption": "recommend",
+          "options": [
+            "recommend",
+            "pay",
+            "table"
+          ],
+          "explanationRu": "Recommend означает «рекомендовать / советовать»."
+        },
+        {
+          "id": "restaurant-fill-4",
+          "situationRu": "После вкусного ужина вы благодарите:",
+          "sentenceBefore": "Thank you for ",
+          "sentenceAfter": ".",
+          "translationRu": "Спасибо за ужин.",
+          "correctOption": "dinner",
+          "options": [
+            "dinner",
+            "menu",
+            "spicy"
+          ],
+          "explanationRu": "Dinner означает «ужин»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "restaurant-tile-1",
+          "promptRu": "Столик на двоих, пожалуйста",
+          "correctWords": [
+            "A",
+            "table",
+            "for",
+            "two,",
+            "please"
+          ],
+          "extraWords": [
+            "one"
+          ],
+          "mistakeHint": "A table (столик) — for two, (на двоих) — please."
+        },
+        {
+          "id": "restaurant-tile-2",
+          "promptRu": "Не острое, пожалуйста",
+          "correctWords": [
+            "Not",
+            "spicy,",
+            "please"
+          ],
+          "extraWords": [
+            "no"
+          ],
+          "mistakeHint": "Not (не) — spicy, (острое) — please."
+        },
+        {
+          "id": "restaurant-tile-3",
+          "promptRu": "Суп и салат",
+          "correctWords": [
+            "Soup",
+            "and",
+            "salad"
+          ],
+          "extraWords": [
+            "tea"
+          ],
+          "mistakeHint": "Soup (суп) — and (и) — salad (салат)."
+        },
+        {
+          "id": "restaurant-tile-4",
+          "promptRu": "Что вы посоветуете?",
+          "correctWords": [
+            "What",
+            "do",
+            "you",
+            "recommend?"
+          ],
+          "extraWords": [
+            "like"
+          ],
+          "mistakeHint": "What do you (что вы) — recommend? (советуете)."
+        },
+        {
+          "id": "restaurant-tile-5",
+          "promptRu": "Спасибо за ужин",
+          "correctWords": [
+            "Thank",
+            "you",
+            "for",
+            "dinner"
+          ],
+          "extraWords": [
+            "breakfast"
+          ],
+          "mistakeHint": "Thank you (спасибо) — for dinner (за ужин)."
+        }
+      ],
+      "dialogue": {
+        "title": "Ужин в уютном ресторане",
+        "partnerRole": "Официант",
+        "settingRu": "Вы пришли на спокойный ужин вдвоём.",
+        "turns": [
+          {
+            "id": "restaurant-dlg-1",
+            "partnerEn": "Good evening! Welcome to our restaurant.",
+            "partnerRu": "Добрый вечер! Добро пожаловать в наш ресторан.",
+            "goalRu": "Попросите столик на двоих",
+            "correctReplyEn": "Good evening! A table for two, please.",
+            "options": [
+              {
+                "en": "Good evening! A table for two, please.",
+                "hintRu": "Добрый вечер! Столик на двоих, пожалуйста."
+              },
+              {
+                "en": "Thank you for dinner.",
+                "hintRu": "Спасибо за ужин."
+              },
+              {
+                "en": "Can we pay together?",
+                "hintRu": "Можем мы заплатить вместе?"
+              }
+            ],
+            "feedbackRu": "Отлично! Официант провожает вас к столику."
+          },
+          {
+            "id": "restaurant-dlg-2",
+            "partnerEn": "Here is the menu. Are you ready to order?",
+            "partnerRu": "Вот меню. Вы готовы заказать?",
+            "goalRu": "Закажите суп и салат, не острые",
+            "correctReplyEn": "Soup and salad, please. Not spicy, please.",
+            "options": [
+              {
+                "en": "Soup and salad, please. Not spicy, please.",
+                "hintRu": "Суп и салат, пожалуйста. Не острые."
+              },
+              {
+                "en": "The menu, please.",
+                "hintRu": "Меню, пожалуйста."
+              }
+            ],
+            "feedbackRu": "Замечательно! Всё учтено."
+          },
+          {
+            "id": "restaurant-dlg-3",
+            "partnerEn": "Was everything delicious?",
+            "partnerRu": "Всё было вкусно?",
+            "goalRu": "Поблагодарите за ужин",
+            "correctReplyEn": "Yes, it was delicious! Thank you for dinner.",
+            "options": [
+              {
+                "en": "Yes, it was delicious! Thank you for dinner.",
+                "hintRu": "Да, очень вкусно! Спасибо за ужин."
+              },
+              {
+                "en": "What do you recommend?",
+                "hintRu": "Что вы посоветуете?"
+              }
+            ],
+            "feedbackRu": "Браво! Прекрасный вечер в ресторане."
+          }
+        ],
+        "closingEn": "Thank you! Have a lovely evening!",
+        "closingRu": "Спасибо! Прекрасного вечера!"
+      }
+    },
+    {
+      "id": "phone-internet",
+      "order": 13,
+      "weekLabel": "Неделя 2",
+      "title": "Телефон, связь и помощь близким",
+      "subtitle": "Разговор по телефону, сообщения, зарядка и просьба записать",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Простые фразы про телефон и связь",
+        "body": "Когда связь прерывается или нужно что-то записать, выручают короткие фразы: «Can you hear me?» (Вы меня слышите?) и «Please write it down» (Пожалуйста, запишите это).",
+        "keyPoints": [
+          "«Can you hear me?» — главная фраза при созвоне по телефону или видеосвязи.",
+          "«Please write it down» — не стесняйтесь просить написать адрес или цену на бумаге.",
+          "«Take a photo, please» — вежливая просьба сфотографировать вас."
+        ],
+        "pronunciationTip": {
+          "title": "Слово «write» (писать)",
+          "text": "Первая буква «w» в слове write не читается — произносится «райт» (точно так же, как «направо»)."
+        },
+        "example": {
+          "en": "Please write it down",
+          "ru": "Пожалуйста, запишите это",
+          "note": "Очень помогает, если сложно воспринять адрес или цифру на слух."
+        }
+      },
+      "phrases": [
+        {
+          "id": "phone-1",
+          "en": "Can you hear me?",
+          "ru": "Вы меня слышите?",
+          "transcriptionRu": "Кэн ю хи́а ми?",
+          "usageNote": "В начале разговора по телефону или видеосвязи.",
+          "wordBreakdown": [
+            {
+              "en": "Can you",
+              "ru": "можете ли вы"
+            },
+            {
+              "en": "hear",
+              "ru": "слышать"
+            },
+            {
+              "en": "me",
+              "ru": "меня"
+            }
+          ],
+          "memoryTip": "Hear («хи́а») — слышать (внутри есть слово ear — ухо!)."
+        },
+        {
+          "id": "phone-2",
+          "en": "I will call you back",
+          "ru": "Я вам перезвоню",
+          "transcriptionRu": "Ай вил кол ю бэк",
+          "usageNote": "Когда неудобно говорить прямо сейчас.",
+          "wordBreakdown": [
+            {
+              "en": "I will",
+              "ru": "я (буду)"
+            },
+            {
+              "en": "call you back",
+              "ru": "перезвоню вам"
+            }
+          ],
+          "memoryTip": "Call («кол») — звонить, back («бэк») — обратно."
+        },
+        {
+          "id": "phone-3",
+          "en": "Send me a message",
+          "ru": "Пришлите мне сообщение",
+          "transcriptionRu": "Сэнд ми э мэ́сидж",
+          "usageNote": "Удобно, когда проще прочитать текст.",
+          "wordBreakdown": [
+            {
+              "en": "Send me",
+              "ru": "пришлите мне"
+            },
+            {
+              "en": "a message",
+              "ru": "сообщение"
+            }
+          ],
+          "memoryTip": "Message («мэ́сидж») — сообщение (как «мессенджер»)."
+        },
+        {
+          "id": "phone-4",
+          "en": "My phone is charging",
+          "ru": "Мой телефон заряжается",
+          "transcriptionRu": "Май фо́ун из ча́джин",
+          "usageNote": "Объяснить, почему телефон на зарядке.",
+          "wordBreakdown": [
+            {
+              "en": "My phone",
+              "ru": "мой телефон"
+            },
+            {
+              "en": "is charging",
+              "ru": "заряжается"
+            }
+          ],
+          "memoryTip": "Phone («фо́ун») — телефон."
+        },
+        {
+          "id": "phone-5",
+          "en": "Where can I charge my phone?",
+          "ru": "Где я могу зарядить телефон?",
+          "transcriptionRu": "Вэ́а кэн ай чадж май фо́ун?",
+          "usageNote": "Полезно в аэропорту, кафе или поезде.",
+          "wordBreakdown": [
+            {
+              "en": "Where can I",
+              "ru": "где я могу"
+            },
+            {
+              "en": "charge",
+              "ru": "зарядить"
+            },
+            {
+              "en": "my phone",
+              "ru": "мой телефон"
+            }
+          ],
+          "memoryTip": "Charge («чадж») — зарядить."
+        },
+        {
+          "id": "phone-6",
+          "en": "The connection is bad",
+          "ru": "Связь плохая",
+          "transcriptionRu": "Зэ конэ́кшн из бэд",
+          "usageNote": "Когда собеседника плохо слышно.",
+          "wordBreakdown": [
+            {
+              "en": "The connection",
+              "ru": "связь"
+            },
+            {
+              "en": "is bad",
+              "ru": "плохая"
+            }
+          ],
+          "memoryTip": "Connection («конэ́кшн») — соединение, связь."
+        },
+        {
+          "id": "phone-7",
+          "en": "Please write it down",
+          "ru": "Пожалуйста, запишите это",
+          "transcriptionRu": "Плиз райт ит да́ун",
+          "usageNote": "Протяните блокнот или экран телефона.",
+          "wordBreakdown": [
+            {
+              "en": "Please",
+              "ru": "пожалуйста"
+            },
+            {
+              "en": "write it down",
+              "ru": "запишите это"
+            }
+          ],
+          "memoryTip": "Write down («райт да́ун») — записать на бумагу."
+        },
+        {
+          "id": "phone-8",
+          "en": "Take a photo, please",
+          "ru": "Сделайте фото, пожалуйста",
+          "transcriptionRu": "Тэйк э фо́утоу, плиз",
+          "usageNote": "Вежливо попросить прохожего сфотографировать вас.",
+          "wordBreakdown": [
+            {
+              "en": "Take",
+              "ru": "сделайте"
+            },
+            {
+              "en": "a photo",
+              "ru": "фотографию"
+            },
+            {
+              "en": "please",
+              "ru": "пожалуйста"
+            }
+          ],
+          "memoryTip": "Photo («фо́утоу») понятно без перевода."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "phone-fill-1",
+          "situationRu": "Вы созвонились и проверяете, слышит ли вас собеседник:",
+          "sentenceBefore": "Can you ",
+          "sentenceAfter": " me?",
+          "translationRu": "Вы меня слышите?",
+          "correctOption": "hear",
+          "options": [
+            "hear",
+            "photo",
+            "charge"
+          ],
+          "explanationRu": "Hear означает «слышать»."
+        },
+        {
+          "id": "phone-fill-2",
+          "situationRu": "Вы просите написать адрес в блокноте:",
+          "sentenceBefore": "Please ",
+          "sentenceAfter": " it down.",
+          "translationRu": "Пожалуйста, запишите это.",
+          "correctOption": "write",
+          "options": [
+            "write",
+            "send",
+            "call"
+          ],
+          "explanationRu": "Write it down — «запишите это»."
+        },
+        {
+          "id": "phone-fill-3",
+          "situationRu": "Вы просите прислать сообщение в мессенджер:",
+          "sentenceBefore": "Send me a ",
+          "sentenceAfter": ".",
+          "translationRu": "Пришлите мне сообщение.",
+          "correctOption": "message",
+          "options": [
+            "message",
+            "connection",
+            "phone"
+          ],
+          "explanationRu": "Message означает «сообщение»."
+        },
+        {
+          "id": "phone-fill-4",
+          "situationRu": "Вы просите прохожего сфотографировать вас на фоне площади:",
+          "sentenceBefore": "Take a ",
+          "sentenceAfter": ", please.",
+          "translationRu": "Сделайте фото, пожалуйста.",
+          "correctOption": "photo",
+          "options": [
+            "photo",
+            "message",
+            "hear"
+          ],
+          "explanationRu": "Take a photo — «сделать фотографию»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "phone-tile-1",
+          "promptRu": "Вы меня слышите?",
+          "correctWords": [
+            "Can",
+            "you",
+            "hear",
+            "me?"
+          ],
+          "extraWords": [
+            "see"
+          ],
+          "mistakeHint": "Can you (можете ли вы) — hear me? (слышать меня)."
+        },
+        {
+          "id": "phone-tile-2",
+          "promptRu": "Пожалуйста, запишите это",
+          "correctWords": [
+            "Please",
+            "write",
+            "it",
+            "down"
+          ],
+          "extraWords": [
+            "here"
+          ],
+          "mistakeHint": "Please — write it down (запишите это)."
+        },
+        {
+          "id": "phone-tile-3",
+          "promptRu": "Пришлите мне сообщение",
+          "correctWords": [
+            "Send",
+            "me",
+            "a",
+            "message"
+          ],
+          "extraWords": [
+            "call"
+          ],
+          "mistakeHint": "Send me (пришлите мне) — a message (сообщение)."
+        },
+        {
+          "id": "phone-tile-4",
+          "promptRu": "Сделайте фото, пожалуйста",
+          "correctWords": [
+            "Take",
+            "a",
+            "photo,",
+            "please"
+          ],
+          "extraWords": [
+            "phone"
+          ],
+          "mistakeHint": "Take a photo, (сделайте фото) — please."
+        },
+        {
+          "id": "phone-tile-5",
+          "promptRu": "Связь плохая",
+          "correctWords": [
+            "The",
+            "connection",
+            "is",
+            "bad"
+          ],
+          "extraWords": [
+            "good"
+          ],
+          "mistakeHint": "The connection (связь) — is bad (плохая)."
+        }
+      ],
+      "dialogue": {
+        "title": "Прогулка с телефоном",
+        "partnerRole": "Прохожий",
+        "settingRu": "Вы гуляете по красивой площади и хотите сфотографироваться, а потом найти розетку.",
+        "turns": [
+          {
+            "id": "phone-dlg-1",
+            "partnerEn": "Hello! Can I help you?",
+            "partnerRu": "Здравствуйте! Могу я вам помочь?",
+            "goalRu": "Вежливо попросите сделать фото",
+            "correctReplyEn": "Excuse me, take a photo, please.",
+            "options": [
+              {
+                "en": "Excuse me, take a photo, please.",
+                "hintRu": "Извините, сделайте фото, пожалуйста."
+              },
+              {
+                "en": "The connection is bad.",
+                "hintRu": "Связь плохая."
+              },
+              {
+                "en": "I will call you back.",
+                "hintRu": "Я вам перезвоню."
+              }
+            ],
+            "feedbackRu": "Отлично! Прохожий с радостью делает снимок."
+          },
+          {
+            "id": "phone-dlg-2",
+            "partnerEn": "Here you go! Great photo!",
+            "partnerRu": "Вот, пожалуйста! Отличное фото!",
+            "goalRu": "Спросите, где можно зарядить телефон",
+            "correctReplyEn": "Thank you! Where can I charge my phone?",
+            "options": [
+              {
+                "en": "Thank you! Where can I charge my phone?",
+                "hintRu": "Спасибо! Где я могу зарядить телефон?"
+              },
+              {
+                "en": "Can you hear me?",
+                "hintRu": "Вы меня слышите?"
+              }
+            ],
+            "feedbackRu": "Замечательно! Очень полезный вопрос."
+          },
+          {
+            "id": "phone-dlg-3",
+            "partnerEn": "There is a cafe on Oak Street, number twelve.",
+            "partnerRu": "На Оук-стрит, дом 12 есть кафе.",
+            "goalRu": "Попросите записать адрес",
+            "correctReplyEn": "Please write it down.",
+            "options": [
+              {
+                "en": "Please write it down.",
+                "hintRu": "Пожалуйста, запишите это."
+              },
+              {
+                "en": "Send me a message.",
+                "hintRu": "Пришлите мне сообщение."
+              }
+            ],
+            "feedbackRu": "Браво! Теперь адрес точно не потеряется."
+          }
+        ],
+        "closingEn": "Of course, here it is!",
+        "closingRu": "Конечно, вот, пожалуйста!"
+      }
+    },
+    {
+      "id": "weekend-walk",
+      "order": 14,
+      "weekLabel": "Неделя 2",
+      "title": "Свободное общение и прогулка",
+      "subtitle": "Тёплые фразы для спокойной беседы, прогулки и завершения второй недели",
+      "durationMinutes": 18,
+      "rule": {
+        "title": "Вы уже знаете больше, чем кажется!",
+        "body": "За 14 дней вы освоили больше сотни живых фраз. Чтобы выразить радость или благодарность в беседе, используйте простые связки: «I really like...» (Мне очень нравится...) и «It was nice talking to you» (Было приятно с вами поговорить).",
+        "keyPoints": [
+          "«I really like this place» — тёплый комплимент парку, городу или кафе.",
+          "«It was nice talking to you» — красивое завершение любой дружеской беседы.",
+          "«I understand much more now» — повод гордиться своими успехами!"
+        ],
+        "pronunciationTip": {
+          "title": "Слово «quiet» (тихий, спокойный)",
+          "text": "Читается мягко в два слога: «ква́йэт». «Зэ парк из вэ́ри ква́йэт» — «Парк очень тихий»."
+        },
+        "example": {
+          "en": "It was nice talking to you",
+          "ru": "Было приятно с вами поговорить",
+          "note": "Эту фразу всегда приятно услышать в конце разговора."
+        }
+      },
+      "phrases": [
+        {
+          "id": "walk-1",
+          "en": "I really like this place",
+          "ru": "Мне очень нравится это место",
+          "transcriptionRu": "Ай ри́эли лайк зис плэйс",
+          "usageNote": "О парке, кафе или городе.",
+          "wordBreakdown": [
+            {
+              "en": "I really like",
+              "ru": "мне очень нравится"
+            },
+            {
+              "en": "this place",
+              "ru": "это место"
+            }
+          ],
+          "memoryTip": "Really («ри́эли») — действительно, очень; place («плэйс») — место."
+        },
+        {
+          "id": "walk-2",
+          "en": "The park is very quiet",
+          "ru": "Парк очень тихий",
+          "transcriptionRu": "Зэ парк из вэ́ри ква́йэт",
+          "usageNote": "Спокойное описание приятного места.",
+          "wordBreakdown": [
+            {
+              "en": "The park",
+              "ru": "парк"
+            },
+            {
+              "en": "is very quiet",
+              "ru": "очень тихий"
+            }
+          ],
+          "memoryTip": "Quiet («ква́йэт») — тихий, спокойный."
+        },
+        {
+          "id": "walk-3",
+          "en": "Where can we sit?",
+          "ru": "Где мы можем присесть?",
+          "transcriptionRu": "Вэ́а кэн ви сит?",
+          "usageNote": "На прогулке, в парке или кафе.",
+          "wordBreakdown": [
+            {
+              "en": "Where can we",
+              "ru": "где мы можем"
+            },
+            {
+              "en": "sit",
+              "ru": "присесть"
+            }
+          ],
+          "memoryTip": "Sit («сит») — сидеть, присесть."
+        },
+        {
+          "id": "walk-4",
+          "en": "Thank you for your help",
+          "ru": "Спасибо за вашу помощь",
+          "transcriptionRu": "Сэнк ю фор йор хэлп",
+          "usageNote": "Искренняя благодарность за поддержку.",
+          "wordBreakdown": [
+            {
+              "en": "Thank you",
+              "ru": "спасибо"
+            },
+            {
+              "en": "for your help",
+              "ru": "за вашу помощь"
+            }
+          ],
+          "memoryTip": "Help («хэлп») — помощь."
+        },
+        {
+          "id": "walk-5",
+          "en": "It was nice talking to you",
+          "ru": "Было приятно с вами поговорить",
+          "transcriptionRu": "Ит воз найс то́кин ту ю",
+          "usageNote": "Красивое прощание после беседы.",
+          "wordBreakdown": [
+            {
+              "en": "It was nice",
+              "ru": "было приятно"
+            },
+            {
+              "en": "talking to you",
+              "ru": "поговорить с вами"
+            }
+          ],
+          "memoryTip": "Talking («то́кин») — разговор (как «ток-шоу»)."
+        },
+        {
+          "id": "walk-6",
+          "en": "I understand much more now",
+          "ru": "Теперь я понимаю намного больше",
+          "transcriptionRu": "Ай андэстэ́нд мач мор на́у",
+          "usageNote": "Ваша заслуженная гордость после двух недель!",
+          "wordBreakdown": [
+            {
+              "en": "I understand",
+              "ru": "я понимаю"
+            },
+            {
+              "en": "much more now",
+              "ru": "намного больше сейчас"
+            }
+          ],
+          "memoryTip": "More («мор») — больше, now («на́у») — сейчас."
+        },
+        {
+          "id": "walk-7",
+          "en": "See you tomorrow",
+          "ru": "Увидимся завтра",
+          "transcriptionRu": "Си ю тумо́роу",
+          "usageNote": "Тёплое прощание до завтра.",
+          "wordBreakdown": [
+            {
+              "en": "See you",
+              "ru": "увидимся"
+            },
+            {
+              "en": "tomorrow",
+              "ru": "завтра"
+            }
+          ],
+          "memoryTip": "See you + tomorrow = «Увидимся завтра»."
+        },
+        {
+          "id": "walk-8",
+          "en": "Have a wonderful weekend",
+          "ru": "Прекрасных выходных",
+          "transcriptionRu": "Хэв э ва́ндэфул ви́кэнд",
+          "usageNote": "Говорят в пятницу или субботу.",
+          "wordBreakdown": [
+            {
+              "en": "Have",
+              "ru": "имейте"
+            },
+            {
+              "en": "a wonderful",
+              "ru": "прекрасных"
+            },
+            {
+              "en": "weekend",
+              "ru": "выходных"
+            }
+          ],
+          "memoryTip": "Weekend («ви́кэнд») — «конец недели», выходные."
+        }
+      ],
+      "fillBlankExercises": [
+        {
+          "id": "walk-fill-1",
+          "situationRu": "Вы гуляете в красивом парке и делитесь впечатлением:",
+          "sentenceBefore": "I really like this ",
+          "sentenceAfter": ".",
+          "translationRu": "Мне очень нравится это место.",
+          "correctOption": "place",
+          "options": [
+            "place",
+            "help",
+            "weekend"
+          ],
+          "explanationRu": "Place означает «место»."
+        },
+        {
+          "id": "walk-fill-2",
+          "situationRu": "Вы благодарите человека, который вам помог:",
+          "sentenceBefore": "Thank you for your ",
+          "sentenceAfter": ".",
+          "translationRu": "Спасибо за вашу помощь.",
+          "correctOption": "help",
+          "options": [
+            "help",
+            "park",
+            "now"
+          ],
+          "explanationRu": "Help означает «помощь»."
+        },
+        {
+          "id": "walk-fill-3",
+          "situationRu": "Вы заканчиваете приятную беседу:",
+          "sentenceBefore": "It was nice ",
+          "sentenceAfter": " to you.",
+          "translationRu": "Было приятно с вами поговорить.",
+          "correctOption": "talking",
+          "options": [
+            "talking",
+            "quiet",
+            "sit"
+          ],
+          "explanationRu": "Talking to you — «поговорить с вами»."
+        },
+        {
+          "id": "walk-fill-4",
+          "situationRu": "В пятницу вечером вы желаете знакомым хороших выходных:",
+          "sentenceBefore": "Have a wonderful ",
+          "sentenceAfter": "!",
+          "translationRu": "Прекрасных выходных!",
+          "correctOption": "weekend",
+          "options": [
+            "weekend",
+            "place",
+            "more"
+          ],
+          "explanationRu": "Weekend означает «выходные»."
+        }
+      ],
+      "tileExercises": [
+        {
+          "id": "walk-tile-1",
+          "promptRu": "Мне очень нравится это место",
+          "correctWords": [
+            "I",
+            "really",
+            "like",
+            "this",
+            "place"
+          ],
+          "extraWords": [
+            "very"
+          ],
+          "mistakeHint": "I really like (мне очень нравится) — this place (это место)."
+        },
+        {
+          "id": "walk-tile-2",
+          "promptRu": "Где мы можем присесть?",
+          "correctWords": [
+            "Where",
+            "can",
+            "we",
+            "sit?"
+          ],
+          "extraWords": [
+            "I"
+          ],
+          "mistakeHint": "Where can we (где мы можем) — sit? (присесть)."
+        },
+        {
+          "id": "walk-tile-3",
+          "promptRu": "Спасибо за вашу помощь",
+          "correctWords": [
+            "Thank",
+            "you",
+            "for",
+            "your",
+            "help"
+          ],
+          "extraWords": [
+            "my"
+          ],
+          "mistakeHint": "Thank you — for your help (за вашу помощь)."
+        },
+        {
+          "id": "walk-tile-4",
+          "promptRu": "Увидимся завтра",
+          "correctWords": [
+            "See",
+            "you",
+            "tomorrow"
+          ],
+          "extraWords": [
+            "today"
+          ],
+          "mistakeHint": "See you (увидимся) — tomorrow (завтра)."
+        },
+        {
+          "id": "walk-tile-5",
+          "promptRu": "Прекрасных выходных",
+          "correctWords": [
+            "Have",
+            "a",
+            "wonderful",
+            "weekend"
+          ],
+          "extraWords": [
+            "day"
+          ],
+          "mistakeHint": "Have — a wonderful (прекрасных) — weekend (выходных)."
+        }
+      ],
+      "dialogue": {
+        "title": "Прогулка в тихом парке",
+        "partnerRole": "Собеседник",
+        "settingRu": "Вы гуляете в тихом зелёном парке в конце недели.",
+        "turns": [
+          {
+            "id": "walk-dlg-1",
+            "partnerEn": "This park is so peaceful today!",
+            "partnerRu": "В этом парке сегодня так спокойно!",
+            "goalRu": "Скажите, что вам очень нравится это место",
+            "correctReplyEn": "Yes, I really like this place.",
+            "options": [
+              {
+                "en": "Yes, I really like this place.",
+                "hintRu": "Да, мне очень нравится это место."
+              },
+              {
+                "en": "Have a wonderful weekend!",
+                "hintRu": "Прекрасных выходных!"
+              },
+              {
+                "en": "Thank you for your help.",
+                "hintRu": "Спасибо за вашу помощь."
+              }
+            ],
+            "feedbackRu": "Отлично! Очень тёплый отклик."
+          },
+          {
+            "id": "walk-dlg-2",
+            "partnerEn": "Your English is getting really good!",
+            "partnerRu": "Ваш английский становится всё лучше!",
+            "goalRu": "Ответьте, что теперь понимаете намного больше",
+            "correctReplyEn": "Thank you! I understand much more now.",
+            "options": [
+              {
+                "en": "Thank you! I understand much more now.",
+                "hintRu": "Спасибо! Теперь я понимаю намного больше."
+              },
+              {
+                "en": "Where can we sit?",
+                "hintRu": "Где мы можем присесть?"
+              }
+            ],
+            "feedbackRu": "Замечательно! Вы действительно многому научились."
+          },
+          {
+            "id": "walk-dlg-3",
+            "partnerEn": "I have to go now. See you soon!",
+            "partnerRu": "Мне пора идти. Скоро увидимся!",
+            "goalRu": "Поблагодарите за беседу и пожелайте прекрасных выходных",
+            "correctReplyEn": "It was nice talking to you! Have a wonderful weekend.",
+            "options": [
+              {
+                "en": "It was nice talking to you! Have a wonderful weekend.",
+                "hintRu": "Было приятно с вами поговорить! Прекрасных выходных."
+              },
+              {
+                "en": "The park is very quiet.",
+                "hintRu": "Парк очень тихий."
+              }
+            ],
+            "feedbackRu": "Браво! Вы успешно прошли все 14 дней курса Marble!"
+          }
+        ],
+        "closingEn": "You too! Goodbye!",
+        "closingRu": "И вам тоже! До свидания!"
+      }
+    }
+  ]
+}
